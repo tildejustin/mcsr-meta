@@ -101,7 +101,7 @@ fun main() {
         }
     }
     handleOptiFine(mods)
-    json.decodeFromString<HashMap<String, List<String>>>(aprilFoolsModsPath.resolve("external.json").readText()).forEach { (version, extras) ->
+    json.decodeFromString<HashMap<String, List<String>>>(aprilFoolsModsPath.resolve("external.json").readText()).forEach { [version, extras] ->
         val id = version.split("/", ";")[0]
         mods.find { it.modid == id }?.versions?.find { afVersionMatches(it, version) }?.targetVersion?.addAll(extras) ?: throw NoSuchElementException(version)
     }
@@ -120,13 +120,13 @@ fun handleExtraMods() {
         // what's an error handling
         val rangeUrlPairs = json.decodeFromString<GitHubRelease>(
             URI.create("https://api.github.com/repos/${parts[0]}/${parts[1]}/releases/" + if (parts.size > 2) "tags/${parts[2]}" else "latest").toURL().readText()
-        ).assets.mapNotNull { asset ->
-            if ("-sources.jar" in asset.name) return@mapNotNull null
-            val rangeKeys = kv.value.keys.filter { it in asset.name }
+        ).assets.mapNotNull { (val url, val name) ->
+            if ("-sources.jar" in name) return@mapNotNull null
+            val rangeKeys = kv.value.keys.filter { it in name }
             if (rangeKeys.isEmpty()) return@mapNotNull null
             if (rangeKeys.size > 1) throw IllegalStateException("bad release filters")
             val range = kv.value[rangeKeys[0]]!!.flatMap { createSemverRangeFromFolderName(it) }.toSortedSet(comparer)
-            Pair(asset.url, range)
+            Pair(url, range)
         }
         // test for modid / desc
         val testUrl = rangeUrlPairs.first().first
@@ -140,22 +140,23 @@ fun handleExtraMods() {
             homepages.getOrElse(templateFmj.id) { "https://github.com/${parts[0]}/${parts[1]}" },
             versionList,
             traits = conditions.getOrDefault(templateFmj.id, emptyList()),
-            incompatibilities = extraModIncompatibilities.filter { it.contains(templateFmj.id) }.flatten().filter { it != templateFmj.id }.sorted()
+            incompatibilities = extraModIncompatibilities.filter { it.contains(templateFmj.id) }.flatten().filter { it != templateFmj.id }.sorted(),
+            license = templateFmj.license
         )
         // TODO: overrides
         extraMods.add(mod)
-        rangeUrlPairs.forEach {
-            val path = handleAltExternalDownload(templateFmj.id, it.first.substringAfterLast('/'), it.first).path
-            val (sha1, sha512, size) = hashPath(path)
+        rangeUrlPairs.forEach { (val first, val second) ->
+            val path = handleAltExternalDownload(templateFmj.id, first.substringAfterLast('/'), first).path
+            val [sha1, sha512, size] = hashPath(path)
             val newFmj = readFabricModJson(path)
             versionList.add(
                 Meta.ModVersion(
-                    it.second,
+                    second,
                     newFmj.version,
-                    it.first,
+                    first,
                     sha1, sha512, size,
-                    dependencies = addExtraDeps(newFmj, it.second),
-                    intermediary = getIntermediary(newFmj.id, path, it.second).toList()
+                    dependencies = addExtraDeps(newFmj, second),
+                    intermediary = getIntermediary(newFmj.id, path, second).toList()
                 )
             )
         }
@@ -175,11 +176,11 @@ fun handleExtraMods() {
         val bestPerVersion = HashMap<String, ModrinthVersion>()
         json.decodeFromString<List<ModrinthVersion>>(URI.create("https://api.modrinth.com/v2/project/${id}/version").toURL().readText())
             // todo: fix
-            .filter { "forge" !in it.loaders && (it.files[0].filename != "LoTAS1.11.2-2.1.2.jar") || id in listOf("no-telemetry", "no-chat-restrictions") }.forEach { version ->
+            .filter { (val loaders, val files) -> "forge" !in loaders && (files[0].filename != "LoTAS1.11.2-2.1.2.jar") || id in listOf("no-telemetry", "no-chat-restrictions") }.forEach { version ->
                 version.gameVersions.filter { it in entry.value || entry.value.isEmpty() }.forEach { bestPerVersion.computeIfAbsent(it) { _ -> version } }
             }
         val versionBests = HashMap<ModrinthVersion, MutableSet<String>>()
-        bestPerVersion.forEach { (k, v) -> versionBests.computeIfAbsent(v) { _ -> mutableSetOf() }.add(k) }
+        bestPerVersion.forEach { [k, v] -> versionBests.computeIfAbsent(v) { _ -> mutableSetOf() }.add(k) }
         val dummy = versionBests.keys
             .filter { mrVersion -> mrVersion.gameVersions.any { versionOrNull(it) != null } }
             .maxBy { it.gameVersions.mapNotNull(::versionOrNull).max() }
@@ -193,13 +194,14 @@ fun handleExtraMods() {
             homepages.getOrElse(fmj.id) { "https://modrinth.com/mod/${id}" },
             versionList,
             traits = conditions.getOrDefault(fmj.id, emptyList()),
-            incompatibilities = extraModIncompatibilities.filter { it.contains(fmj.id) }.flatten().filter { it != fmj.id }.sorted()
+            incompatibilities = extraModIncompatibilities.filter { it.contains(fmj.id) }.flatten().filter { it != fmj.id }.sorted(),
+            license = fmj.license
         )
         // TODO: overrides
         extraMods.add(mod)
-        versionBests.forEach { (k, v) ->
+        versionBests.forEach { [k, v] ->
             val path = handleAltExternalDownload(fmj.id, k.files[0].filename, k.files[0].url).path
-            val (sha1, sha512, size) = hashPath(path)
+            val [sha1, sha512, size] = hashPath(path)
             versionList.add(
                 Meta.ModVersion(
                     v.toSortedSet(comparer),
@@ -242,6 +244,7 @@ fun handleOptiFine(mods: MutableList<Meta.Mod>) {
         "https://optifine.net/home",
         mutableListOf(),
         incompatibilities = modIncompatibilities.filter { it.contains("optifine") }.flatten().filter { it != "optifine" }.sorted(),
+        license = "ARR"
     )
     val optifineLight = Meta.Mod(
         "optifine-light",
@@ -250,6 +253,7 @@ fun handleOptiFine(mods: MutableList<Meta.Mod>) {
         "https://optifine.net/home",
         mutableListOf(),
         incompatibilities = modIncompatibilities.filter { it.contains("optifine-light") }.flatten().filter { it != "optifine-light" }.sorted(),
+        license = "ARR"
     )
     mods.add(optifine)
     mods.add(optifineLight)
@@ -278,7 +282,7 @@ fun handleOptiFine(mods: MutableList<Meta.Mod>) {
     (normalList + lightList).forEach { data ->
         val url = "https://optifine.net/download?f=${data.filename}"
         val targets = mutableSetOf(data.target, *optiFineData.additionalCompatibility.getOrDefault(data.filename, emptyList()).toTypedArray())
-        val (sha1, sha512, size) = hashPath(handleAltExternalDownload("optifine", data.filename, url).path)
+        val [sha1, sha512, size] = hashPath(handleAltExternalDownload("optifine", data.filename, url).path)
         (if (data.edition == "L") optifineLight else optifine).versions.add(
             Meta.ModVersion(
                 targets,
@@ -356,7 +360,7 @@ fun readAdditionalData() {
     githubReleases = additionalMetadata.githubReleases
     modrinthReleases = additionalMetadata.modrinthReleases
     extraEntries = additionalMetadata.extraEntries
-    additionalMetadata.extraTraits.forEach { (k, v) -> conditions.getOrPut(k) { ArrayList() }.addAll(v) }
+    additionalMetadata.extraTraits.forEach { [k, v] -> conditions.getOrPut(k) { ArrayList() }.addAll(v) }
 }
 
 fun generateMod(modFolder: Path, versions: MutableList<Meta.ModVersion>): Meta.Mod {
@@ -382,6 +386,7 @@ fun generateMod(modFolder: Path, versions: MutableList<Meta.ModVersion>): Meta.M
         modIncompatibilities.filter { it.contains(modFolder.name) }.flatten().filter { it != modFolder.name }.sorted(),
         unrecommendedMods[modFolder.name]?.isNotEmpty() ?: true,
         obsoleteMods[modFolder.name]?.isEmpty() ?: false,
+        newestModInfo.license
     )
 }
 
@@ -406,8 +411,8 @@ fun generateModVersion(modid: String, modFile: Path, rangeName: String, gitId: S
     val info = readFabricModJson(modFile)
     val unrecommendedIntersection = unrecommendedMods[modid]?.flatMap { createSemverRangeFromFolderName(it) }?.intersect(range)
     val obsoleteIntersection = obsoleteMods[modid]?.flatMap { createSemverRangeFromFolderName(it) }?.intersect(range)
-    val (sha1, sha512, size) = hashPath(modFile)
-    val oldVersion = current.find { it.sha512 == sha512 && it.url.substringAfterLast('/') == modUrl.substringAfterLast('/') }
+    val [sha1, sha512, size] = hashPath(modFile)
+    val oldVersion = current.find { (val url, val sha5121 = sha512) -> sha5121 == sha512 && url.substringAfterLast('/') == modUrl.substringAfterLast('/') }
     if (oldVersion != null) modUrl = oldVersion.url
     return Meta.ModVersion(
         range,
@@ -492,12 +497,12 @@ fun handleAltExternalDownload(modid: String, filename: String, url: String): Rea
 }
 
 fun handleExternalMod(jsonPath: Path): RealizedExternalMod {
-    val externalMod = json.decodeFromString<ExternalModJson>(jsonPath.readText())
+    (val link, val hash) = json.decodeFromString<ExternalModJson>(jsonPath.readText())
     val downloadedJar = tempFileName(jsonPath.parent, jsonPath)
     if (!noReload) {
-        downloadExternalMod(downloadedJar, externalMod.link, externalMod.hash)
+        downloadExternalMod(downloadedJar, link, hash)
     }
-    return RealizedExternalMod(downloadedJar, externalMod.link)
+    return RealizedExternalMod(downloadedJar, link)
 }
 
 fun downloadExternalMod(tempPath: Path, url: String, hash: String?) {
@@ -519,7 +524,7 @@ fun readFabricModJson(mod: Path): FabricModJson {
             val jsonData = Files.readAllBytes(jsonFilePath)
             return json.decodeFromString<FabricModJson>(String(jsonData))
         }
-    } catch (e: ZipException) {
+    } catch (_: ZipException) {
         println(mod)
         throw RuntimeException()
     }

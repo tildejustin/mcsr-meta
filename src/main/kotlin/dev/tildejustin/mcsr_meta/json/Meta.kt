@@ -3,7 +3,6 @@ package dev.tildejustin.mcsr_meta.json
 import kotlinx.serialization.*
 
 @Serializable
-@OptIn(ExperimentalSerializationApi::class)
 data class Meta(val schemaVersion: Int, val mods: List<Mod>) {
     @Serializable
     data class Mod(
@@ -15,7 +14,8 @@ data class Meta(val schemaVersion: Int, val mods: List<Mod>) {
         @EncodeDefault(EncodeDefault.Mode.NEVER) val traits: List<String> = listOf(),
         @EncodeDefault(EncodeDefault.Mode.NEVER) val incompatibilities: List<String> = listOf(),
         @EncodeDefault(EncodeDefault.Mode.NEVER) val recommended: Boolean = true,
-        @EncodeDefault(EncodeDefault.Mode.NEVER) val obsolete: Boolean = false
+        @EncodeDefault(EncodeDefault.Mode.NEVER) val obsolete: Boolean = false,
+        @EncodeDefault(EncodeDefault.Mode.NEVER) val license: String = ""
     )
 
     @Serializable

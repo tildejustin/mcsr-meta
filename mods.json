@@ -30,7 +30,8 @@
             "net.legacyfabric:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "antigone",
@@ -51,7 +52,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "antiresourcereload",
@@ -137,7 +139,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "atum",
@@ -627,7 +630,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "biome_threadlocal_fix",
@@ -683,7 +687,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "boundlesswindow",
@@ -778,7 +783,8 @@
       ],
       "traits": [
         "mac-only"
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "chunkcacher",
@@ -896,7 +902,8 @@
         "lazystronghold",
         "worldpreview"
       ],
-      "recommended": false
+      "recommended": false,
+      "license": "MIT"
     },
     {
       "modid": "chunkumulator",
@@ -1010,7 +1017,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "costar",
@@ -1046,7 +1054,8 @@
             "net.legacyfabric:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "dynamicmenufps",
@@ -1132,13 +1141,14 @@
       "incompatibilities": [
         "sleepbackground"
       ],
-      "recommended": false
+      "recommended": false,
+      "license": "MIT"
     },
     {
       "modid": "extra-options",
       "name": "Extra Options",
       "description": "Backports the 1.16.2+ options of reduced distortion effects and reduced fov effects, along with options fine-tuning what those sliders affect",
-      "homepage": "https://github.com/tildejustin/extra-options",
+      "homepage": "https://frontcage.com/t/extra-options-mod-wiki-page/168",
       "versions": [
         {
           "target_version": [
@@ -1374,7 +1384,8 @@
       "traits": [
         "accessibility"
       ],
-      "recommended": false
+      "recommended": false,
+      "license": "MIT"
     },
     {
       "modid": "fabricproxy-lite",
@@ -1550,7 +1561,8 @@
           ]
         }
       ],
-      "recommended": false
+      "recommended": false,
+      "license": "MIT"
     },
     {
       "modid": "fast_reset",
@@ -1766,7 +1778,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "forceport",
@@ -1925,7 +1938,8 @@
             "net.legacyfabric.v2:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "glacier",
@@ -1947,7 +1961,8 @@
           ]
         }
       ],
-      "recommended": false
+      "recommended": false,
+      "license": "MIT"
     },
     {
       "modid": "hermes",
@@ -2579,7 +2594,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "CC0-1.0"
     },
     {
       "modid": "hermes-core",
@@ -2690,7 +2706,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "CC0-1.0"
     },
     {
       "modid": "krypton",
@@ -2947,7 +2964,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "LGPL-3.0"
     },
     {
       "modid": "lazydfu",
@@ -3017,7 +3035,8 @@
             "net.legacyfabric:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "lazystronghold",
@@ -3110,7 +3129,8 @@
       ],
       "incompatibilities": [
         "chunkcacher"
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "legacy-crash-fix",
@@ -3190,7 +3210,8 @@
             "net.legacyfabric:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "legacy-planifolia",
@@ -3267,7 +3288,8 @@
             "net.legacyfabric:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MPL-2.0"
     },
     {
       "modid": "lithium",
@@ -3714,7 +3736,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "LGPL-3.0-only"
     },
     {
       "modid": "mcsrfairplay",
@@ -3744,7 +3767,7 @@
       "modid": "no-paus",
       "name": "No Paus",
       "description": "Backports pause on lost focus disabling functionality from 12w34a to earlier versions",
-      "homepage": "https://github.com/tildejustin/no-paus",
+      "homepage": "https://git.sr.ht/~tildejustin/no-paus",
       "versions": [
         {
           "target_version": [
@@ -3760,13 +3783,14 @@
             "net.legacyfabric:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "optifabric",
       "name": "OptiFabric",
       "description": "OptiFabric is a mod that loads OptiFine into Fabric",
-      "homepage": "https://github.com/tildejustin/optifabric",
+      "homepage": "https://git.sr.ht/~tildejustin/optifabric",
       "versions": [
         {
           "target_version": [
@@ -3838,7 +3862,8 @@
       "incompatibilities": [
         "starlight",
         "worldpreview"
-      ]
+      ],
+      "license": "MPL-2.0"
     },
     {
       "modid": "optifabric-origins",
@@ -3867,7 +3892,8 @@
       "incompatibilities": [
         "starlight",
         "worldpreview"
-      ]
+      ],
+      "license": "MPL-2.0"
     },
     {
       "modid": "optifine",
@@ -4699,7 +4725,8 @@
         "optifine-light",
         "starlight",
         "worldpreview"
-      ]
+      ],
+      "license": "ARR"
     },
     {
       "modid": "optifine-light",
@@ -4931,7 +4958,8 @@
       ],
       "incompatibilities": [
         "optifine"
-      ]
+      ],
+      "license": "ARR"
     },
     {
       "modid": "phosphor",
@@ -5031,7 +5059,8 @@
       "incompatibilities": [
         "starlight"
       ],
-      "obsolete": true
+      "obsolete": true,
+      "license": "LGPL-3.0-only"
     },
     {
       "modid": "planifolia",
@@ -5242,7 +5271,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "retino",
@@ -5325,7 +5355,8 @@
       ],
       "traits": [
         "mac-only"
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "seedqueue",
@@ -5384,7 +5415,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "setspawnmod",
@@ -5590,7 +5622,8 @@
       ],
       "incompatibilities": [
         "worldpreview"
-      ]
+      ],
+      "license": "LGPL-3.0-only"
     },
     {
       "modid": "sleepbackground",
@@ -5802,7 +5835,8 @@
       ],
       "incompatibilities": [
         "dynamicmenufps"
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "sodium",
@@ -6245,7 +6279,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "Polyform-Shield-1.0.0"
     },
     {
       "modid": "sodiummac",
@@ -6272,7 +6307,8 @@
       ],
       "traits": [
         "mac-only"
-      ]
+      ],
+      "license": "LGPL-3.0-only"
     },
     {
       "modid": "speedrunapi",
@@ -6497,7 +6533,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "speedrunigt",
@@ -7226,13 +7263,14 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "standardsettings",
       "name": "StandardSettings",
       "description": "Resets settings to a configured default at the start of a run.",
-      "homepage": "https://github.com/KingContaria/StandardSettings",
+      "homepage": "https://frontcage.com/t/standardsettings-mod-wiki-page/133",
       "versions": [
         {
           "target_version": [
@@ -7732,7 +7770,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "starlight",
@@ -7918,7 +7957,8 @@
         "optifabric-origins",
         "optifine",
         "phosphor"
-      ]
+      ],
+      "license": "LGPL-3.0-only"
     },
     {
       "modid": "state-output",
@@ -8129,7 +8169,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "stats-per-world",
@@ -8192,7 +8233,8 @@
             "net.ornithemc:calamus-intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "tabfocus",
@@ -8329,7 +8371,8 @@
             "net.legacyfabric:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "voyager",
@@ -8365,7 +8408,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "WTFPL"
     },
     {
       "modid": "worldpreview",
@@ -8550,7 +8594,8 @@
         "optifabric-origins",
         "optifine",
         "setspawnmod"
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "z-buffer-fog",

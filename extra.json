@@ -23,7 +23,8 @@
       ],
       "traits": [
         "mac-only"
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "custom-map-resetter",
@@ -224,7 +225,8 @@
       ],
       "incompatibilities": [
         "atum"
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "draaft",
@@ -248,7 +250,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "CC0-1.0"
     },
     {
       "modid": "draftout",
@@ -260,11 +263,11 @@
           "target_version": [
             "26.3"
           ],
-          "version": "1.17.2",
-          "url": "https://cdn.modrinth.com/data/wNlielYC/versions/keCFw7dS/draftout-1.17.2.jar",
-          "sha1": "98f58a55a63595a8a745ba8de622d0538095bb5a",
-          "sha512": "dbbfeaca3bf2e0acea94305e4534266632b08e354fe707853b84cbe2f393993891d89a0e54363c3944746cccefdcbfaef7b7f2ffe1ceffa8e334546216e369f8",
-          "size": 7017588,
+          "version": "1.18.0",
+          "url": "https://cdn.modrinth.com/data/wNlielYC/versions/MDDuShtC/draftout-1.18.0.jar",
+          "sha1": "1e5630f4f4af31b991ad764ba8445bcc08c6c963",
+          "sha512": "f19d1144ae13dd63e0e8d35742b55a79929a86a718958a8f0266f8316b3ce3f88ff393f8c5a44c067cadf93c07cb8a85451a2ceac1fcbded6eabdea02d023f9b",
+          "size": 7147280,
           "intermediary": [
             "net.fabricmc:intermediary"
           ]
@@ -282,7 +285,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "All-Rights-Reserved"
     },
     {
       "modid": "fsg-mod",
@@ -322,7 +326,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "ghostrunner",
@@ -346,7 +351,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "half-heart-hardcore",
@@ -446,7 +452,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "icarus",
@@ -519,7 +526,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "infinipearl",
@@ -540,7 +548,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "iris",
@@ -561,7 +570,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "LGPL-3.0-only"
     },
     {
       "modid": "legacyelytras",
@@ -608,7 +618,8 @@
             "net.legacyfabric:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "CC0-1.0"
     },
     {
       "modid": "logmod",
@@ -632,7 +643,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "GPL-3.0"
     },
     {
       "modid": "lotas",
@@ -867,7 +879,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "GPTv3"
     },
     {
       "modid": "mcsrranked",
@@ -879,11 +892,11 @@
           "target_version": [
             "1.16.1"
           ],
-          "version": "5.8.26",
-          "url": "https://cdn.modrinth.com/data/I9W1u5Ac/versions/nt5s6inb/mcsrranked-5.8.26.jar",
-          "sha1": "709007c9beedc70ae0e5e9b1119b0c86409c6f6f",
-          "sha512": "491447889a75d2caa315b50955a519c7ced36b3ac5530369ffbd7c21b25d305969f97442ff4e49fad84cd0e24ef1a355d54e81fb4e14237ca905e07610b825f8",
-          "size": 27738025,
+          "version": "6.0.12",
+          "url": "https://cdn.modrinth.com/data/I9W1u5Ac/versions/Uppa2nGO/mcsrranked-6.0.12.jar",
+          "sha1": "3a896bf8cb13c695206cd59db5f0fa650bbe1069",
+          "sha512": "bc2cd6b137fb5beccff7d8b690bc59388546da2f9c4cba2bf5c979f86d561625ea72a4eef50192369d514880b0efd1881af9f890e76d7af3d3671c82de9d9f47",
+          "size": 45116945,
           "dependencies": [
             "lithium"
           ],
@@ -891,7 +904,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "All Rights Reserved"
     },
     {
       "modid": "no-telemetry",
@@ -912,7 +926,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MPL-2.0-no-copyleft-exception"
     },
     {
       "modid": "nochatrestrictions",
@@ -924,16 +939,17 @@
           "target_version": [
             "26.3"
           ],
-          "version": "Fabric-MC26.3-v1.3.0",
-          "url": "https://cdn.modrinth.com/data/z440MEwJ/versions/l4Pr3hk8/NoChatRestrictions-Fabric-MC26.3-v1.3.0.jar",
-          "sha1": "26baec9303152b126bd01469955efb6fb7bdc22f",
-          "sha512": "a8efe7fff44340695cd31c6c5028747997d4d23afcd6b58c7eb69d2d6586205fccc8c508ae3a2c22804e36db49530c297f1f9d598e21dd4ead1215db1dca0ff3",
-          "size": 16017,
+          "version": "Fabric-MC26.3-v1.4.0",
+          "url": "https://cdn.modrinth.com/data/z440MEwJ/versions/hVSRCMnN/NoChatRestrictions-Fabric-MC26.3-v1.4.0.jar",
+          "sha1": "b51227b9e5e3e5702a7280c164d3fcf3e9a6ab91",
+          "sha512": "6e31a47d6eac68a23d4a1d92a39adc77509fe5c381375b8faeb37f10a5aae4973502f36cb520fad6992c85a908e39e98168fceebdf22edf2ef628e7f41cf9611",
+          "size": 13859,
           "intermediary": [
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "WTFPL"
     },
     {
       "modid": "noverworld",
@@ -954,7 +970,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "GPL-3.0"
     },
     {
       "modid": "peepopractice",
@@ -978,7 +995,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "pogloot",
@@ -1064,7 +1082,8 @@
             "net.legacyfabric:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "All-Rights-Reserved"
     },
     {
       "modid": "pogworld",
@@ -1098,7 +1117,8 @@
             "net.fabricmc:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "GNU AGPLv3"
     },
     {
       "modid": "replaymod",
@@ -1143,7 +1163,8 @@
       ],
       "incompatibilities": [
         "speedrunigt"
-      ]
+      ],
+      "license": "MIT"
     },
     {
       "modid": "tasmod",
@@ -1164,7 +1185,8 @@
             "net.legacyfabric:intermediary"
           ]
         }
-      ]
+      ],
+      "license": "GPLv3"
     }
   ]
 }

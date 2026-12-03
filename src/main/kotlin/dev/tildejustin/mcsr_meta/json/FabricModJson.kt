@@ -5,12 +5,12 @@ import kotlinx.serialization.builtins.*
 import kotlinx.serialization.json.*
 
 @Serializable
-@OptIn(ExperimentalSerializationApi::class)
 class FabricModJson(
     val version: String,
     val id: String,
     var name: String,
     var description: String = "",
+    val license: String = "",
     val depends: Map<String, @Serializable(with = ListSerializer::class) List<String>> = emptyMap()
 )
 
