@@ -370,10 +370,10 @@
           "size": 12855074,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "GPL-3.0-or-later"
         }
-      ],
-      "license": "GPL-3.0-or-later"
+      ]
     }
   ]
 }
