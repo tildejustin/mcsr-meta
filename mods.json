@@ -28,10 +28,10 @@
           "size": 22025,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "antigone",
@@ -50,10 +50,10 @@
           "size": 4359,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "antiresourcereload",
@@ -75,7 +75,8 @@
           "size": 7849,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -91,7 +92,8 @@
           "size": 7721,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -104,7 +106,8 @@
           "size": 13891,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -120,7 +123,8 @@
           "size": 13097,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -137,10 +141,10 @@
           "size": 8049,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "atum",
@@ -160,7 +164,8 @@
           "size": 47681,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -175,7 +180,8 @@
           "size": 33509,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -192,7 +198,8 @@
           "size": 33651,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -205,7 +212,8 @@
           "size": 33547,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -218,7 +226,8 @@
           "size": 33205,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -232,7 +241,8 @@
           "size": 33544,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -245,7 +255,8 @@
           "size": 33361,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -262,7 +273,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -279,7 +291,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -292,7 +305,8 @@
           "size": 39794,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -309,7 +323,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -322,7 +337,8 @@
           "size": 40513,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -339,7 +355,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -358,7 +375,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -375,7 +393,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -393,7 +412,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -412,7 +432,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -428,7 +449,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -441,7 +463,8 @@
           "size": 40297,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -454,7 +477,8 @@
           "size": 40019,
           "intermediary": [
             "net.legacyfabric.v2:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -467,7 +491,8 @@
           "size": 34702,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -480,7 +505,8 @@
           "size": 34713,
           "intermediary": [
             "net.legacyfabric.v2:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -494,7 +520,8 @@
           "size": 33946,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -507,7 +534,8 @@
           "size": 34064,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -520,7 +548,8 @@
           "size": 40335,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -533,7 +562,8 @@
           "size": 39703,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -546,7 +576,8 @@
           "size": 37792,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -560,7 +591,8 @@
           "size": 33773,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -573,7 +605,8 @@
           "size": 29878,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -586,7 +619,8 @@
           "size": 34105,
           "intermediary": [
             "net.legacyfabric.v2:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -602,7 +636,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -615,7 +650,8 @@
           "size": 33384,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -628,10 +664,10 @@
           "size": 18678,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "biome_threadlocal_fix",
@@ -685,10 +721,10 @@
           "size": 5063,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "boundlesswindow",
@@ -707,7 +743,8 @@
           "size": 22665,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -723,7 +760,8 @@
           "size": 22619,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -778,13 +816,13 @@
           "size": 23292,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
       ],
       "traits": [
         "mac-only"
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "chunkcacher",
@@ -816,7 +854,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -832,7 +871,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -849,7 +889,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -870,7 +911,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -892,7 +934,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
       ],
       "traits": [
@@ -902,8 +945,7 @@
         "lazystronghold",
         "worldpreview"
       ],
-      "recommended": false,
-      "license": "MIT"
+      "recommended": false
     },
     {
       "modid": "chunkumulator",
@@ -923,7 +965,8 @@
           "size": 99075,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -940,7 +983,8 @@
           "size": 99072,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -955,7 +999,8 @@
           "size": 99082,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -969,7 +1014,8 @@
           "size": 99078,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -985,7 +1031,8 @@
           "size": 99088,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1000,7 +1047,8 @@
           "size": 99061,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1015,10 +1063,10 @@
           "size": 99046,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "costar",
@@ -1037,7 +1085,8 @@
           "size": 5114,
           "intermediary": [
             "net.legacyfabric.v2:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1052,10 +1101,10 @@
           "size": 5113,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "dynamicmenufps",
@@ -1075,7 +1124,8 @@
           "obsolete": true,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1122,7 +1172,8 @@
           "size": 5851,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1135,14 +1186,14 @@
           "size": 5112,
           "intermediary": [
             "net.legacyfabric.v2:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
       ],
       "incompatibilities": [
         "sleepbackground"
       ],
-      "recommended": false,
-      "license": "MIT"
+      "recommended": false
     },
     {
       "modid": "extra-options",
@@ -1165,7 +1216,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1182,7 +1234,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1202,7 +1255,8 @@
           "size": 11552,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1215,7 +1269,8 @@
           "size": 18657,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1239,7 +1294,8 @@
           "size": 15462,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1252,7 +1308,8 @@
           "size": 15461,
           "intermediary": [
             "net.legacyfabric.v2:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1266,7 +1323,8 @@
           "size": 18154,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1279,7 +1337,8 @@
           "size": 18130,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1298,7 +1357,8 @@
           "size": 18132,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1313,7 +1373,8 @@
           "size": 15211,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1332,7 +1393,8 @@
           "size": 15013,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1346,7 +1408,8 @@
           "size": 15011,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1365,7 +1428,8 @@
           "size": 19487,
           "intermediary": [
             "net.ornithemc:calamus-intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1378,14 +1442,14 @@
           "size": 15454,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
       ],
       "traits": [
         "accessibility"
       ],
-      "recommended": false,
-      "license": "MIT"
+      "recommended": false
     },
     {
       "modid": "fabricproxy-lite",
@@ -1412,7 +1476,8 @@
           "size": 269774,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1425,7 +1490,8 @@
           "size": 269710,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1440,7 +1506,8 @@
           "size": 273059,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1453,7 +1520,8 @@
           "size": 209342,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1466,7 +1534,8 @@
           "size": 199793,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1479,7 +1548,8 @@
           "size": 198417,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1493,7 +1563,8 @@
           "size": 192643,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1506,7 +1577,8 @@
           "size": 182962,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1519,7 +1591,8 @@
           "size": 150162,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1532,7 +1605,8 @@
           "size": 287982,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1545,7 +1619,8 @@
           "size": 287695,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1558,11 +1633,11 @@
           "size": 289496,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
       ],
-      "recommended": false,
-      "license": "MIT"
+      "recommended": false
     },
     {
       "modid": "fast_reset",
@@ -1583,7 +1658,8 @@
           "size": 12444,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1598,7 +1674,8 @@
           "size": 12510,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1621,7 +1698,8 @@
           "size": 12535,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1638,7 +1716,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1657,7 +1736,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1672,7 +1752,8 @@
           "size": 12489,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1688,7 +1769,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1707,7 +1789,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1728,7 +1811,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1744,7 +1828,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1760,7 +1845,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1776,10 +1862,10 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "forceport",
@@ -1802,7 +1888,8 @@
           "size": 30560,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1817,7 +1904,8 @@
           "size": 30219,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1875,7 +1963,8 @@
           "size": 30076,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1923,7 +2012,8 @@
           "size": 30190,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -1936,10 +2026,10 @@
           "size": 30201,
           "intermediary": [
             "net.legacyfabric.v2:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "glacier",
@@ -1958,11 +2048,11 @@
           "size": 240722,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
       ],
-      "recommended": false,
-      "license": "MIT"
+      "recommended": false
     },
     {
       "modid": "hermes",
@@ -1981,7 +2071,8 @@
           "size": 368823,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -1994,7 +2085,8 @@
           "size": 368875,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2007,7 +2099,8 @@
           "size": 368034,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2020,7 +2113,8 @@
           "size": 368035,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2033,7 +2127,8 @@
           "size": 368033,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2046,7 +2141,8 @@
           "size": 540045,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2059,7 +2155,8 @@
           "size": 539811,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2072,7 +2169,8 @@
           "size": 539814,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2085,7 +2183,8 @@
           "size": 539891,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2098,7 +2197,8 @@
           "size": 539892,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2111,7 +2211,8 @@
           "size": 539891,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2124,7 +2225,8 @@
           "size": 539903,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2137,7 +2239,8 @@
           "size": 539667,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2150,7 +2253,8 @@
           "size": 539667,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2163,7 +2267,8 @@
           "size": 539665,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2176,7 +2281,8 @@
           "size": 539488,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2189,7 +2295,8 @@
           "size": 539485,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2202,7 +2309,8 @@
           "size": 539487,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2215,7 +2323,8 @@
           "size": 539492,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2228,7 +2337,8 @@
           "size": 539199,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2241,7 +2351,8 @@
           "size": 539198,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2254,7 +2365,8 @@
           "size": 539243,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2267,7 +2379,8 @@
           "size": 539244,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2280,7 +2393,8 @@
           "size": 539240,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2293,7 +2407,8 @@
           "size": 539247,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2306,7 +2421,8 @@
           "size": 539974,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2319,7 +2435,8 @@
           "size": 539940,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2332,7 +2449,8 @@
           "size": 539940,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2345,7 +2463,8 @@
           "size": 539803,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2358,7 +2477,8 @@
           "size": 539539,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2371,7 +2491,8 @@
           "size": 539397,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2384,7 +2505,8 @@
           "size": 539393,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2397,7 +2519,8 @@
           "size": 539408,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2410,7 +2533,8 @@
           "size": 539414,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2423,7 +2547,8 @@
           "size": 539347,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2436,7 +2561,8 @@
           "size": 539348,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2449,7 +2575,8 @@
           "size": 539348,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2462,7 +2589,8 @@
           "size": 539346,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2475,7 +2603,8 @@
           "size": 539093,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2488,7 +2617,8 @@
           "size": 539090,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2501,7 +2631,8 @@
           "size": 541201,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2514,7 +2645,8 @@
           "size": 541201,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2527,7 +2659,8 @@
           "size": 541199,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2540,7 +2673,8 @@
           "size": 541201,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2553,7 +2687,8 @@
           "size": 541132,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2566,7 +2701,8 @@
           "size": 541132,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2579,7 +2715,8 @@
           "size": 541131,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -2592,10 +2729,10 @@
           "size": 541103,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         }
-      ],
-      "license": "CC0-1.0"
+      ]
     },
     {
       "modid": "hermes-core",
@@ -2704,10 +2841,10 @@
           "recommended": false,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         }
-      ],
-      "license": "CC0-1.0"
+      ]
     },
     {
       "modid": "krypton",
@@ -2726,7 +2863,8 @@
           "size": 268849,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0"
         },
         {
           "target_version": [
@@ -2739,7 +2877,8 @@
           "size": 268842,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0"
         },
         {
           "target_version": [
@@ -2754,7 +2893,8 @@
           "size": 268664,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0"
         },
         {
           "target_version": [
@@ -2769,7 +2909,8 @@
           "size": 270195,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0"
         },
         {
           "target_version": [
@@ -2785,7 +2926,8 @@
           "size": 270170,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0"
         },
         {
           "target_version": [
@@ -2802,7 +2944,8 @@
           "size": 161045,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0"
         },
         {
           "target_version": [
@@ -2817,7 +2960,8 @@
           "size": 163822,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0"
         },
         {
           "target_version": [
@@ -2832,7 +2976,8 @@
           "size": 167163,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0"
         },
         {
           "target_version": [
@@ -2847,7 +2992,8 @@
           "size": 185895,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0"
         },
         {
           "target_version": [
@@ -2860,7 +3006,8 @@
           "size": 185840,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0"
         },
         {
           "target_version": [
@@ -2875,7 +3022,8 @@
           "size": 175000,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0"
         },
         {
           "target_version": [
@@ -2888,7 +3036,8 @@
           "size": 146115,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0"
         },
         {
           "target_version": [
@@ -2903,7 +3052,8 @@
           "size": 132286,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0"
         },
         {
           "target_version": [
@@ -2916,7 +3066,8 @@
           "size": 127183,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "GPL-3.0"
         },
         {
           "target_version": [
@@ -2929,7 +3080,8 @@
           "size": 127244,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "GPL-3.0"
         },
         {
           "target_version": [
@@ -2945,7 +3097,8 @@
           "size": 118261,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -2962,10 +3115,10 @@
           "size": 118220,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "LGPL-3.0"
+      ]
     },
     {
       "modid": "lazydfu",
@@ -2987,7 +3140,8 @@
           "size": 14531,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -3020,7 +3174,8 @@
           "size": 15517,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -3033,10 +3188,10 @@
           "size": 16567,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "lazystronghold",
@@ -3056,7 +3211,8 @@
           "size": 13959,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -3069,7 +3225,8 @@
           "size": 13908,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -3082,7 +3239,8 @@
           "size": 12878,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -3095,7 +3253,8 @@
           "size": 17889,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -3108,7 +3267,8 @@
           "size": 18827,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -3121,7 +3281,8 @@
           "size": 17426,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
       ],
       "traits": [
@@ -3129,8 +3290,7 @@
       ],
       "incompatibilities": [
         "chunkcacher"
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "legacy-crash-fix",
@@ -3163,7 +3323,8 @@
           "size": 8166,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -3176,7 +3337,8 @@
           "size": 8181,
           "intermediary": [
             "net.legacyfabric.v2:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -3208,10 +3370,10 @@
           "size": 8497,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "legacy-planifolia",
@@ -3235,7 +3397,8 @@
           ],
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MPL-2.0"
         },
         {
           "target_version": [
@@ -3252,7 +3415,8 @@
           ],
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MPL-2.0"
         },
         {
           "target_version": [
@@ -3269,7 +3433,8 @@
           ],
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MPL-2.0"
         },
         {
           "target_version": [
@@ -3286,10 +3451,10 @@
           ],
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MPL-2.0"
         }
-      ],
-      "license": "MPL-2.0"
+      ]
     },
     {
       "modid": "lithium",
@@ -3311,7 +3476,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3324,7 +3490,8 @@
           "size": 912850,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3339,7 +3506,8 @@
           "size": 912821,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3352,7 +3520,8 @@
           "size": 900462,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3365,7 +3534,8 @@
           "size": 835455,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3378,7 +3548,8 @@
           "size": 830020,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3391,7 +3562,8 @@
           "size": 839866,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3404,7 +3576,8 @@
           "size": 792413,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3417,7 +3590,8 @@
           "size": 792413,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3430,7 +3604,8 @@
           "size": 791052,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3443,7 +3618,8 @@
           "size": 797555,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3457,7 +3633,8 @@
           "size": 744541,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3470,7 +3647,8 @@
           "size": 797454,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3483,7 +3661,8 @@
           "size": 797184,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3496,7 +3675,8 @@
           "size": 684742,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3509,7 +3689,8 @@
           "size": 684743,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3522,7 +3703,8 @@
           "size": 716022,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3535,7 +3717,8 @@
           "size": 716022,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3548,7 +3731,8 @@
           "size": 688442,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3561,7 +3745,8 @@
           "size": 691483,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3574,7 +3759,8 @@
           "size": 645863,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3587,7 +3773,8 @@
           "size": 639391,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3600,7 +3787,8 @@
           "size": 638431,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3613,7 +3801,8 @@
           "size": 639001,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3626,7 +3815,8 @@
           "size": 476626,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3639,7 +3829,8 @@
           "size": 475664,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3652,7 +3843,8 @@
           "size": 555165,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3665,7 +3857,8 @@
           "size": 449519,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3678,7 +3871,8 @@
           "size": 385473,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3692,7 +3886,8 @@
           "size": 444781,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3708,7 +3903,8 @@
           "size": 349400,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3721,7 +3917,8 @@
           "size": 356163,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -3734,10 +3931,10 @@
           "size": 314549,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         }
-      ],
-      "license": "LGPL-3.0-only"
+      ]
     },
     {
       "modid": "mcsrfairplay",
@@ -3781,10 +3978,10 @@
           "size": 34792,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "optifabric",
@@ -3837,7 +4034,8 @@
           "size": 448470,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MPL-2.0"
         },
         {
           "target_version": [
@@ -3856,14 +4054,14 @@
           "size": 457725,
           "intermediary": [
             "net.ornithemc:calamus-intermediary"
-          ]
+          ],
+          "license": "MPL-2.0"
         }
       ],
       "incompatibilities": [
         "starlight",
         "worldpreview"
-      ],
-      "license": "MPL-2.0"
+      ]
     },
     {
       "modid": "optifabric-origins",
@@ -3886,14 +4084,14 @@
           "size": 168208,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MPL-2.0"
         }
       ],
       "incompatibilities": [
         "starlight",
         "worldpreview"
-      ],
-      "license": "MPL-2.0"
+      ]
     },
     {
       "modid": "optifine",
@@ -3918,7 +4116,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -3937,7 +4136,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -3956,7 +4156,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -3975,7 +4176,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -3994,7 +4196,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4013,7 +4216,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4032,7 +4236,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4051,7 +4256,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4071,7 +4277,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4090,7 +4297,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4109,7 +4317,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4128,7 +4337,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4147,7 +4357,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4166,7 +4377,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4185,7 +4397,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4204,7 +4417,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4223,7 +4437,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4242,7 +4457,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4261,7 +4477,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4280,7 +4497,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4299,7 +4517,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4318,7 +4537,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4337,7 +4557,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4356,7 +4577,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4375,7 +4597,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4394,7 +4617,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4413,7 +4637,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4432,7 +4657,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4451,7 +4677,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4470,7 +4697,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4489,7 +4717,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4508,7 +4737,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4527,7 +4757,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4547,7 +4778,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4566,7 +4798,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4585,7 +4818,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4604,7 +4838,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4623,7 +4858,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4642,7 +4878,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4661,7 +4898,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4680,7 +4918,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4699,7 +4938,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4718,15 +4958,15 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         }
       ],
       "incompatibilities": [
         "optifine-light",
         "starlight",
         "worldpreview"
-      ],
-      "license": "ARR"
+      ]
     },
     {
       "modid": "optifine-light",
@@ -4752,7 +4992,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4772,7 +5013,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4792,7 +5034,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4812,7 +5055,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4832,7 +5076,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4852,7 +5097,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4873,7 +5119,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4893,7 +5140,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4913,7 +5161,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4933,7 +5182,8 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         },
         {
           "target_version": [
@@ -4953,13 +5203,13 @@
             "net.legacyfabric.v2:intermediary",
             "net.ornithemc:calamus-intermediary",
             "net.ornithemc:calamus-intermediary-gen2"
-          ]
+          ],
+          "license": "All Rights Reserved"
         }
       ],
       "incompatibilities": [
         "optifine"
-      ],
-      "license": "ARR"
+      ]
     },
     {
       "modid": "phosphor",
@@ -4982,7 +5232,8 @@
           "size": 88018,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -4997,7 +5248,8 @@
           "size": 90017,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -5011,7 +5263,8 @@
           "size": 90535,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -5027,7 +5280,8 @@
           "size": 93350,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -5040,7 +5294,8 @@
           "size": 92485,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -5053,14 +5308,14 @@
           "size": 111927,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         }
       ],
       "incompatibilities": [
         "starlight"
       ],
-      "obsolete": true,
-      "license": "LGPL-3.0-only"
+      "obsolete": true
     },
     {
       "modid": "planifolia",
@@ -5082,7 +5337,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5098,7 +5354,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5116,7 +5373,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5132,7 +5390,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5149,7 +5408,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5167,7 +5427,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5187,7 +5448,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5203,7 +5465,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5219,7 +5482,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5248,7 +5512,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5269,10 +5534,10 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "retino",
@@ -5295,7 +5560,8 @@
           "size": 26161,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5350,13 +5616,13 @@
           "size": 26066,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
       ],
       "traits": [
         "mac-only"
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "seedqueue",
@@ -5379,7 +5645,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5396,7 +5663,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5413,10 +5681,10 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "setspawnmod",
@@ -5436,7 +5704,8 @@
           "size": 85880,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -5471,7 +5740,8 @@
           "size": 85893,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -5505,7 +5775,8 @@
           "size": 86590,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -5518,7 +5789,8 @@
           "size": 87107,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -5545,7 +5817,8 @@
           "size": 86546,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -5558,7 +5831,8 @@
           "size": 86558,
           "intermediary": [
             "net.legacyfabric.v2:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -5578,7 +5852,8 @@
           "size": 86542,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -5593,7 +5868,8 @@
           "size": 86461,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -5614,7 +5890,8 @@
           "size": 86340,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         }
       ],
       "traits": [
@@ -5622,8 +5899,7 @@
       ],
       "incompatibilities": [
         "worldpreview"
-      ],
-      "license": "LGPL-3.0-only"
+      ]
     },
     {
       "modid": "sleepbackground",
@@ -5644,7 +5920,8 @@
           "size": 27114,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5666,7 +5943,8 @@
           "size": 27052,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5686,7 +5964,8 @@
           "size": 27497,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5706,7 +5985,8 @@
           "size": 28477,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5722,7 +6002,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5739,7 +6020,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5753,7 +6035,8 @@
           "size": 28224,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5770,7 +6053,8 @@
           "size": 29843,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5783,7 +6067,8 @@
           "size": 24574,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -5830,13 +6115,13 @@
           "size": 847738,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
       ],
       "incompatibilities": [
         "dynamicmenufps"
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "sodium",
@@ -5855,7 +6140,8 @@
           "size": 1911459,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "Polyform-Shield-1.0.0"
         },
         {
           "target_version": [
@@ -5868,7 +6154,8 @@
           "size": 1885572,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "Polyform-Shield-1.0.0"
         },
         {
           "target_version": [
@@ -5881,7 +6168,8 @@
           "size": 1940135,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "Polyform-Shield-1.0.0"
         },
         {
           "target_version": [
@@ -5895,7 +6183,8 @@
           "size": 1810286,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "Polyform-Shield-1.0.0"
         },
         {
           "target_version": [
@@ -5908,7 +6197,8 @@
           "size": 1914874,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "Polyform-Shield-1.0.0"
         },
         {
           "target_version": [
@@ -5922,7 +6212,8 @@
           "size": 1676903,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "Polyform-Shield-1.0.0"
         },
         {
           "target_version": [
@@ -5937,7 +6228,8 @@
           "size": 1621285,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "Polyform-Shield-1.0.0"
         },
         {
           "target_version": [
@@ -5950,7 +6242,8 @@
           "size": 1336477,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "Polyform-Shield-1.0.0"
         },
         {
           "target_version": [
@@ -5963,7 +6256,8 @@
           "size": 1306799,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "Polyform-Shield-1.0.0"
         },
         {
           "target_version": [
@@ -5977,7 +6271,8 @@
           "size": 1297507,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "Polyform-Shield-1.0.0"
         },
         {
           "target_version": [
@@ -5990,7 +6285,8 @@
           "size": 1574609,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "Polyform-Shield-1.0.0"
         },
         {
           "target_version": [
@@ -6003,7 +6299,8 @@
           "size": 1297761,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "Polyform-Shield-1.0.0"
         },
         {
           "target_version": [
@@ -6016,7 +6313,8 @@
           "size": 990829,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -6029,7 +6327,8 @@
           "size": 964688,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -6043,7 +6342,8 @@
           "size": 949085,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -6056,7 +6356,8 @@
           "size": 916812,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -6069,7 +6370,8 @@
           "size": 971552,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "Polyform-Shield-1.0.0"
         },
         {
           "target_version": [
@@ -6082,7 +6384,8 @@
           "size": 717030,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -6095,7 +6398,8 @@
           "size": 711302,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -6108,7 +6412,8 @@
           "size": 707249,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -6123,7 +6428,8 @@
           "size": 1372575,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -6137,7 +6443,8 @@
           "size": 1318645,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -6150,7 +6457,8 @@
           "size": 1315447,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -6163,7 +6471,8 @@
           "size": 1311910,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -6177,7 +6486,8 @@
           "size": 1286054,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -6190,7 +6500,8 @@
           "size": 528646,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -6206,7 +6517,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -6222,7 +6534,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -6238,7 +6551,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -6251,7 +6565,8 @@
           "size": 712266,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -6264,7 +6579,8 @@
           "size": 956997,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -6277,10 +6593,10 @@
           "size": 1323965,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "Polyform-Shield-1.0.0"
         }
-      ],
-      "license": "Polyform-Shield-1.0.0"
+      ]
     },
     {
       "modid": "sodiummac",
@@ -6302,13 +6618,13 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         }
       ],
       "traits": [
         "mac-only"
-      ],
-      "license": "LGPL-3.0-only"
+      ]
     },
     {
       "modid": "speedrunapi",
@@ -6329,7 +6645,8 @@
           "size": 164697,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6343,7 +6660,8 @@
           "size": 167333,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6357,7 +6675,8 @@
           "size": 167334,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6371,7 +6690,8 @@
           "size": 167164,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6384,7 +6704,8 @@
           "size": 167282,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6398,7 +6719,8 @@
           "size": 166887,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6411,7 +6733,8 @@
           "size": 167262,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6424,7 +6747,8 @@
           "size": 167271,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6439,7 +6763,8 @@
           "size": 166618,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6456,7 +6781,8 @@
           "size": 158574,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6472,7 +6798,8 @@
           "size": 156235,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6486,7 +6813,8 @@
           "size": 155367,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6501,7 +6829,8 @@
           "size": 153448,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6518,7 +6847,8 @@
           "size": 153352,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6531,10 +6861,10 @@
           "size": 153273,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "speedrunigt",
@@ -6553,7 +6883,8 @@
           "size": 1089071,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6566,7 +6897,8 @@
           "size": 1088259,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6581,7 +6913,8 @@
           "size": 1088207,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6594,7 +6927,8 @@
           "size": 1088559,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6607,7 +6941,8 @@
           "size": 1091323,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6620,7 +6955,8 @@
           "size": 1072210,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6633,7 +6969,8 @@
           "size": 1071621,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6646,7 +6983,8 @@
           "size": 1056565,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6659,7 +6997,8 @@
           "size": 1056568,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6672,7 +7011,8 @@
           "size": 1056531,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6685,7 +7025,8 @@
           "size": 1056889,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6698,7 +7039,8 @@
           "size": 1054888,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6712,7 +7054,8 @@
           "size": 1055058,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6725,7 +7068,8 @@
           "size": 1054739,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6738,7 +7082,8 @@
           "size": 1054354,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6751,7 +7096,8 @@
           "size": 1054597,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6764,7 +7110,8 @@
           "size": 1057195,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6777,7 +7124,8 @@
           "size": 1048783,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6790,7 +7138,8 @@
           "size": 1048791,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6803,7 +7152,8 @@
           "size": 859176,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6816,7 +7166,8 @@
           "size": 864370,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6829,7 +7180,8 @@
           "size": 859116,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6842,7 +7194,8 @@
           "size": 833890,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6855,7 +7208,8 @@
           "size": 857873,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6868,7 +7222,8 @@
           "size": 736889,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6881,7 +7236,8 @@
           "size": 854665,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6894,7 +7250,8 @@
           "size": 854672,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6907,7 +7264,8 @@
           "size": 851508,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6920,7 +7278,8 @@
           "size": 851528,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6933,7 +7292,8 @@
           "size": 850733,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6946,7 +7306,8 @@
           "size": 853264,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6959,7 +7320,8 @@
           "size": 851969,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6972,7 +7334,8 @@
           "size": 851814,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6985,7 +7348,8 @@
           "size": 399363,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -6998,7 +7362,8 @@
           "size": 399303,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7011,7 +7376,8 @@
           "size": 399398,
           "intermediary": [
             "net.legacyfabric.v2:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7024,7 +7390,8 @@
           "size": 398440,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7037,7 +7404,8 @@
           "size": 398673,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7050,7 +7418,8 @@
           "size": 398778,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7063,7 +7432,8 @@
           "size": 402699,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7076,7 +7446,8 @@
           "size": 401813,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7089,7 +7460,8 @@
           "size": 413255,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7102,7 +7474,8 @@
           "size": 402214,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7115,7 +7488,8 @@
           "size": 402280,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7131,7 +7505,8 @@
           ],
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7147,7 +7522,8 @@
           ],
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7163,7 +7539,8 @@
           ],
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7179,7 +7556,8 @@
           ],
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7196,7 +7574,8 @@
           ],
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7209,7 +7588,8 @@
           "size": 410094,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7222,7 +7602,8 @@
           "size": 857116,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7235,7 +7616,8 @@
           "size": 854393,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7248,7 +7630,8 @@
           "size": 859195,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7261,10 +7644,10 @@
           "size": 1055913,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "standardsettings",
@@ -7288,7 +7671,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7303,7 +7687,8 @@
           "recommended": false,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -7319,7 +7704,8 @@
           "recommended": false,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -7337,7 +7723,8 @@
           "recommended": false,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -7357,7 +7744,8 @@
           "recommended": false,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -7375,7 +7763,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7391,7 +7780,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7405,7 +7795,8 @@
           "recommended": false,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -7421,7 +7812,8 @@
           "recommended": false,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -7437,7 +7829,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7454,7 +7847,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7471,7 +7865,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7488,7 +7883,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7505,7 +7901,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7523,7 +7920,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7539,7 +7937,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7555,7 +7954,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -7569,7 +7969,8 @@
           "recommended": false,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -7583,7 +7984,8 @@
           "recommended": false,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -7597,7 +7999,8 @@
           "recommended": false,
           "intermediary": [
             "net.legacyfabric.v2:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -7611,7 +8014,8 @@
           "recommended": false,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -7625,7 +8029,8 @@
           "recommended": false,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -7639,7 +8044,8 @@
           "recommended": false,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -7653,7 +8059,8 @@
           "recommended": false,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -7667,7 +8074,8 @@
           "recommended": false,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -7688,7 +8096,8 @@
           "recommended": false,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -7704,7 +8113,8 @@
           "recommended": false,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -7719,7 +8129,8 @@
           "recommended": false,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -7737,7 +8148,8 @@
           "recommended": false,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -7752,7 +8164,8 @@
           "recommended": false,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "CC0-1.0"
         },
         {
           "target_version": [
@@ -7768,10 +8181,10 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "starlight",
@@ -7790,7 +8203,8 @@
           "size": 126410,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -7803,7 +8217,8 @@
           "size": 126413,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -7816,7 +8231,8 @@
           "size": 126416,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -7830,7 +8246,8 @@
           "size": 127368,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -7847,7 +8264,8 @@
           "size": 127465,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -7861,7 +8279,8 @@
           "size": 127318,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -7875,7 +8294,8 @@
           "size": 127235,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -7889,7 +8309,8 @@
           "size": 128416,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -7907,7 +8328,8 @@
           "size": 127553,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -7922,7 +8344,8 @@
           "size": 134448,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -7936,7 +8359,8 @@
           "size": 134817,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         },
         {
           "target_version": [
@@ -7949,7 +8373,8 @@
           "size": 134538,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "LGPL-3.0-only"
         }
       ],
       "incompatibilities": [
@@ -7957,8 +8382,7 @@
         "optifabric-origins",
         "optifine",
         "phosphor"
-      ],
-      "license": "LGPL-3.0-only"
+      ]
     },
     {
       "modid": "state-output",
@@ -7978,7 +8402,8 @@
           "size": 14839,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8015,7 +8440,8 @@
           "size": 14411,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8037,7 +8463,8 @@
           "size": 12720,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8057,7 +8484,8 @@
           "size": 12663,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8070,7 +8498,8 @@
           "size": 12473,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8097,7 +8526,8 @@
           "size": 12684,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8110,7 +8540,8 @@
           "size": 12571,
           "intermediary": [
             "net.legacyfabric.v2:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8133,7 +8564,8 @@
           "size": 13845,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8154,7 +8586,8 @@
           "size": 12667,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8167,10 +8600,10 @@
           "size": 12670,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "stats-per-world",
@@ -8191,7 +8624,8 @@
           "size": 5154,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8212,7 +8646,8 @@
           "size": 4640,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8231,10 +8666,10 @@
           "size": 4580,
           "intermediary": [
             "net.ornithemc:calamus-intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "tabfocus",
@@ -8253,7 +8688,8 @@
           "size": 23755,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8266,7 +8702,8 @@
           "size": 21773,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8279,7 +8716,8 @@
           "size": 20530,
           "intermediary": [
             "net.legacyfabric.v2:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8294,7 +8732,8 @@
           "size": 21748,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8307,7 +8746,8 @@
           "size": 21953,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8320,7 +8760,8 @@
           "size": 21816,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8333,7 +8774,8 @@
           "size": 21484,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8348,7 +8790,8 @@
           "size": 18401,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8369,10 +8812,10 @@
           "size": 18335,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "voyager",
@@ -8406,10 +8849,10 @@
           "size": 4649,
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "WTFPL"
         }
-      ],
-      "license": "WTFPL"
+      ]
     },
     {
       "modid": "worldpreview",
@@ -8432,7 +8875,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8448,7 +8892,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8464,7 +8909,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8481,7 +8927,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8500,7 +8947,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8517,7 +8965,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8535,7 +8984,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8552,7 +9002,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8566,7 +9017,8 @@
           "recommended": false,
           "intermediary": [
             "net.legacyfabric:intermediary"
-          ]
+          ],
+          "license": "MIT"
         },
         {
           "target_version": [
@@ -8582,7 +9034,8 @@
           ],
           "intermediary": [
             "net.fabricmc:intermediary"
-          ]
+          ],
+          "license": "MIT"
         }
       ],
       "traits": [
@@ -8594,8 +9047,7 @@
         "optifabric-origins",
         "optifine",
         "setspawnmod"
-      ],
-      "license": "MIT"
+      ]
     },
     {
       "modid": "z-buffer-fog",

@@ -140,8 +140,7 @@ fun handleExtraMods() {
             homepages.getOrElse(templateFmj.id) { "https://github.com/${parts[0]}/${parts[1]}" },
             versionList,
             traits = conditions.getOrDefault(templateFmj.id, emptyList()),
-            incompatibilities = extraModIncompatibilities.filter { it.contains(templateFmj.id) }.flatten().filter { it != templateFmj.id }.sorted(),
-            license = templateFmj.license
+            incompatibilities = extraModIncompatibilities.filter { it.contains(templateFmj.id) }.flatten().filter { it != templateFmj.id }.sorted()
         )
         // TODO: overrides
         extraMods.add(mod)
@@ -156,7 +155,8 @@ fun handleExtraMods() {
                     first,
                     sha1, sha512, size,
                     dependencies = addExtraDeps(newFmj, second),
-                    intermediary = getIntermediary(newFmj.id, path, second).toList()
+                    intermediary = getIntermediary(newFmj.id, path, second).toList(),
+                    license = newFmj.license
                 )
             )
         }
@@ -194,8 +194,7 @@ fun handleExtraMods() {
             homepages.getOrElse(fmj.id) { "https://modrinth.com/mod/${id}" },
             versionList,
             traits = conditions.getOrDefault(fmj.id, emptyList()),
-            incompatibilities = extraModIncompatibilities.filter { it.contains(fmj.id) }.flatten().filter { it != fmj.id }.sorted(),
-            license = fmj.license
+            incompatibilities = extraModIncompatibilities.filter { it.contains(fmj.id) }.flatten().filter { it != fmj.id }.sorted()
         )
         // TODO: overrides
         extraMods.add(mod)
@@ -209,7 +208,8 @@ fun handleExtraMods() {
                     k.files[0].url,
                     sha1, sha512, size,
                     dependencies = addExtraDeps(fmj, v),
-                    intermediary = getIntermediary(fmj.id, path, v).toList()
+                    intermediary = getIntermediary(fmj.id, path, v).toList(),
+                    license = fmj.license
                 )
             )
         }
@@ -243,8 +243,7 @@ fun handleOptiFine(mods: MutableList<Meta.Mod>) {
         "OptiFine is a Minecraft optimization mod. It allows Minecraft to run faster and look better with full support for shaders, HD textures and many configuration options.",
         "https://optifine.net/home",
         mutableListOf(),
-        incompatibilities = modIncompatibilities.filter { it.contains("optifine") }.flatten().filter { it != "optifine" }.sorted(),
-        license = "ARR"
+        incompatibilities = modIncompatibilities.filter { it.contains("optifine") }.flatten().filter { it != "optifine" }.sorted()
     )
     val optifineLight = Meta.Mod(
         "optifine-light",
@@ -252,8 +251,7 @@ fun handleOptiFine(mods: MutableList<Meta.Mod>) {
         "A version of OptiFine that makes significantly less invasive changes to the game.",
         "https://optifine.net/home",
         mutableListOf(),
-        incompatibilities = modIncompatibilities.filter { it.contains("optifine-light") }.flatten().filter { it != "optifine-light" }.sorted(),
-        license = "ARR"
+        incompatibilities = modIncompatibilities.filter { it.contains("optifine-light") }.flatten().filter { it != "optifine-light" }.sorted()
     )
     mods.add(optifine)
     mods.add(optifineLight)
@@ -291,8 +289,9 @@ fun handleOptiFine(mods: MutableList<Meta.Mod>) {
                 sha1, sha512, size,
                 unrecommendedMods["optifine"]?.none { it in targets } ?: true && (data.edition != "L" || optifine.versions.none { data.target in it.targetVersion }),
                 false,
-                dependencies = addExtraDeps(null, targets, if (data.edition == "L") "optifine-light" else "optifine"),
-                legacyIntermediary
+                addExtraDeps(null, targets, if (data.edition == "L") "optifine-light" else "optifine"),
+                legacyIntermediary,
+                "All Rights Reserved"
             )
         )
     }
@@ -385,8 +384,7 @@ fun generateMod(modFolder: Path, versions: MutableList<Meta.ModVersion>): Meta.M
         conditions.getOrDefault(modFolder.name, emptyList()),
         modIncompatibilities.filter { it.contains(modFolder.name) }.flatten().filter { it != modFolder.name }.sorted(),
         unrecommendedMods[modFolder.name]?.isNotEmpty() ?: true,
-        obsoleteMods[modFolder.name]?.isEmpty() ?: false,
-        newestModInfo.license
+        obsoleteMods[modFolder.name]?.isEmpty() ?: false
     )
 }
 
@@ -422,7 +420,8 @@ fun generateModVersion(modid: String, modFile: Path, rangeName: String, gitId: S
         unrecommendedIntersection?.isEmpty() ?: true,
         obsoleteIntersection?.isNotEmpty() ?: false,
         addExtraDeps(info, range),
-        getIntermediary(modid, modFile, range).sorted()
+        getIntermediary(modid, modFile, range).sorted(),
+        info.license
     )
 }
 
