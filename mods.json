@@ -734,6 +734,7 @@
       "versions": [
         {
           "target_version": [
+            "26.4",
             "26.3"
           ],
           "version": "1.2.0+26.3",
@@ -1875,6 +1876,7 @@
       "versions": [
         {
           "target_version": [
+            "26.4",
             "26.3",
             "26.2",
             "26.1.2",
@@ -2062,13 +2064,27 @@
       "versions": [
         {
           "target_version": [
+            "26.4"
+          ],
+          "version": "0.18.0+MC26.4",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/26.4-26.4.99/hermes-0.18.0+MC26.4.jar",
+          "sha1": "a6d3382161221f061e52a8eb45c340a94c4c3456",
+          "sha512": "f3a3d085e882747009cd7a7892e6e0c157eca5363b9c90167c120e03b2cb4eb27966d349322a948440d66e1a9ce0c7b7cf8fc63525cfc20569105674c25d8158",
+          "size": 374869,
+          "intermediary": [
+            "net.fabricmc:intermediary"
+          ],
+          "license": "CC0-1.0"
+        },
+        {
+          "target_version": [
             "26.3"
           ],
-          "version": "0.16.0+MC26.3",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/26.3-26.3.99/hermes-0.16.0+MC26.3.jar",
-          "sha1": "af69ad358109d2cf669908b544afb4737475af6c",
-          "sha512": "49bba73ea5fb510f07af2246bc2298626a36522eed4ebc1383521187ca90513970de6fd28485cb240210ab65262725419a6cf968e96ac63dcfc6a5ef124628c8",
-          "size": 368823,
+          "version": "0.18.0+MC26.3",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/26.3/hermes-0.18.0+MC26.3.jar",
+          "sha1": "a235c168d476b1fcf42447c289a9fa3f0efef25b",
+          "sha512": "891b5cf9dda79821fc392567d04f7bf2bb35ca8d8c7ce90f9fc05074f4e808c241e9ea0622c21a74ec400967941f7c0ba20df0c678f2be4cd4f6fb60e7eef9d3",
+          "size": 375043,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2078,11 +2094,11 @@
           "target_version": [
             "26.2"
           ],
-          "version": "0.16.0+MC26.2",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/26.2/hermes-0.16.0+MC26.2.jar",
-          "sha1": "9aad54f5e6b8b4d2e3fd01e4026e1d639f45fee7",
-          "sha512": "e30c0f8fbcddecf3d3ae7e9772733af9784c9f1fc32420f0571f99817cff7e437f1544de3bc6b9c4e6f340a125aa11a875ad7d2415db97f76a81c32e91fed3fb",
-          "size": 368875,
+          "version": "0.18.0+MC26.2",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/26.2/hermes-0.18.0+MC26.2.jar",
+          "sha1": "13ed6e8917027d3ef2a9223c244083fa2bcced2e",
+          "sha512": "28668f118c3a38b393a52348167417cd4e79cce41d1f57221c061c11a474020baf2316ae6711a43c056583a70a2edc41f1034d656c02cb12de2ad895e928e9c3",
+          "size": 375108,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2092,11 +2108,11 @@
           "target_version": [
             "26.1.2"
           ],
-          "version": "0.16.0+MC26.1.2",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/26.1.2/hermes-0.16.0+MC26.1.2.jar",
-          "sha1": "1e952bbe50cc6039045da0c5ad991993fb495cb6",
-          "sha512": "d1be8c855441e6927e499da54cb3b1ea9ba3e885ca141087a7816707fd13092aa04d4cf908c102a97f15560edec6c0b6956eb8e51ea7953c8fb452900e5481ba",
-          "size": 368034,
+          "version": "0.18.0+MC26.1.2",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/26.1.2/hermes-0.18.0+MC26.1.2.jar",
+          "sha1": "12b3b6ec403f187523c72de92c7419abf5564364",
+          "sha512": "12400784a80787b1a50a11ade61835e637f99d5dbfc357aaf5124675e6bc35254aebf4d60f895029d2c089bd8915ff3ca579a959404f291dec8c0d530e753721",
+          "size": 374268,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2106,11 +2122,11 @@
           "target_version": [
             "26.1.1"
           ],
-          "version": "0.16.0+MC26.1.1",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/26.1.1/hermes-0.16.0+MC26.1.1.jar",
-          "sha1": "b12855386e6ac0b3b0d8ae89b29cc4758b4f44ae",
-          "sha512": "f8b09b19703b35d6cef1a3cf8f2fca052d103e32e62b8b5c3a43433afe0b5804dbf95645eb6df13f7919003887b133f381befc5164eb18ec03d94081881b3a48",
-          "size": 368035,
+          "version": "0.18.0+MC26.1.1",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/26.1.1/hermes-0.18.0+MC26.1.1.jar",
+          "sha1": "24b268a0606d1f0203d0e17d4d34fc4000bedf27",
+          "sha512": "96cc596eba5bdd45320c57d0b9bd9038253be726779b2d149e1ef0909934719b0ec0c81e944ae4828d91d7c9e69f6400c056e701cff067a4a2109d2e934ab75a",
+          "size": 374264,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2120,11 +2136,11 @@
           "target_version": [
             "26.1"
           ],
-          "version": "0.16.0+MC26.1",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/26.1/hermes-0.16.0+MC26.1.jar",
-          "sha1": "fc5d8416dc52c95901fbc4820245eef0b2f3db4c",
-          "sha512": "00c59000f66dacbf29bc1dd6ee44a0397c78390101511e8fc09b6b97132819b6bfe0ed2ad13594888f46e3abfc0411611d67fb6bc0eec903e43c7a05eb5de674",
-          "size": 368033,
+          "version": "0.18.0+MC26.1",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/26.1/hermes-0.18.0+MC26.1.jar",
+          "sha1": "e1d53e3f5261aa799a9519f574140ac0a8d0dbf6",
+          "sha512": "de49802261b4008304377df3051ed8859c2de64680f30bc621685fddd45263b6aaca76d9025d37d52d403fe00b9ca9d16d22e61812db3b273963419e363b60b9",
+          "size": 374262,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2134,11 +2150,11 @@
           "target_version": [
             "1.21.11"
           ],
-          "version": "0.16.0+MC1.21.11",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.21.11/hermes-0.16.0+MC1.21.11.jar",
-          "sha1": "c87e8941a87beedb7f342a584d2f1677d7792f8f",
-          "sha512": "02d86ecc2ea490083bf86ab2f00a205723ab3b12740fc89aeea5be92ec20a4530a7f21b59145eecdb896db7adfea43b731ba8bc30ad21bc79e1c38e3743cda70",
-          "size": 540045,
+          "version": "0.18.0+MC1.21.11",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.21.11/hermes-0.18.0+MC1.21.11.jar",
+          "sha1": "40333c3f530e8609e6dcfde0f7579de1ac746c4b",
+          "sha512": "5e4526e23d990d652af4344e4370a54bef5b47bd2c9d545629742f290251cdafbf661acdacdc2d6fd6d04b559ac678ca6539ef8761ad7615809728e17cc8658b",
+          "size": 543205,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2148,11 +2164,11 @@
           "target_version": [
             "1.21.10"
           ],
-          "version": "0.16.0+MC1.21.10",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.21.10/hermes-0.16.0+MC1.21.10.jar",
-          "sha1": "c9450fca50cf025be4d6bf1f0941ed8adae18a30",
-          "sha512": "b5ebcfc3cdf5e5fa3ecec2fa6b516a5e21c56de3f2a7160d04990bd2233d90808726f4ca6a5e0573236095620e854d885c2fd8474dcc2a15e6461727549c3000",
-          "size": 539811,
+          "version": "0.18.0+MC1.21.10",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.21.10/hermes-0.18.0+MC1.21.10.jar",
+          "sha1": "f57de5acd3896991e7bbbe5544541b2cd5265a47",
+          "sha512": "9514baabfb50a2a2606ff9a761d288fe0e29a36f758af7ee3a9d0abddd9cc948de63905f3534727cbe7558a8321d504fa41b4dbcb2d06c9e48d44a08576130bd",
+          "size": 542971,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2162,11 +2178,11 @@
           "target_version": [
             "1.21.9"
           ],
-          "version": "0.16.0+MC1.21.9",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.21.9/hermes-0.16.0+MC1.21.9.jar",
-          "sha1": "d52e6b1665688aeb0421bbace48c3c76c7a4ea29",
-          "sha512": "0ff2a58762fd6bed7af9428244fac163cd833a807a409ddfdcd38d4d3437b83dc55350e9bf9097e3583d9129caa73d013e2f7b7ae422870a4da9bda18985b015",
-          "size": 539814,
+          "version": "0.18.0+MC1.21.9",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.21.9/hermes-0.18.0+MC1.21.9.jar",
+          "sha1": "adefbc02996b707702628310cb07730dbd7fc959",
+          "sha512": "1bacec3f9e7abf7a3d33a1b3865a85f26d1b8843736954120d814f5f8e1e723a418238f1387135965a0fc5984509329c79f3daea1fb669cd615473066baa186f",
+          "size": 542971,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2176,11 +2192,11 @@
           "target_version": [
             "1.21.8"
           ],
-          "version": "0.16.0+MC1.21.8",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.21.8/hermes-0.16.0+MC1.21.8.jar",
-          "sha1": "c7106d22956d47ee1ba3a959f7afb763c1ee6577",
-          "sha512": "c79bc51c158e166473f8ae7ad1f48680b13d4d8c0b78a1c289f9d7777a42afcd6f319b08879a3360b11408d16818ecd9ed75ceb103122f1296091085df29f39d",
-          "size": 539891,
+          "version": "0.18.0+MC1.21.8",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.21.8/hermes-0.18.0+MC1.21.8.jar",
+          "sha1": "eca300ae293721ffc1f034843a8cbfb767585fa2",
+          "sha512": "ee12455bd226a9cf37395c40897116bd5a023c5c1ed9668893a75d0b92df0c4b28d186f784a14a539ce1de02ec1549144504fbec42fd84a69a815879b6ed8205",
+          "size": 543050,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2190,11 +2206,11 @@
           "target_version": [
             "1.21.7"
           ],
-          "version": "0.16.0+MC1.21.7",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.21.7/hermes-0.16.0+MC1.21.7.jar",
-          "sha1": "3ce155ae36af904293b803dd474460645ce83b04",
-          "sha512": "669475c8679ebf0d4c7d325238afb212a62943fd3357a857897367eeffcc88b7df0b57d2a3ca93b6c8a414bdf0be7f7fd45158e0959b07acd0f2bc2647ab53e6",
-          "size": 539892,
+          "version": "0.18.0+MC1.21.7",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.21.7/hermes-0.18.0+MC1.21.7.jar",
+          "sha1": "09a66a8d49b75ac5160da7ba9533473cfd274420",
+          "sha512": "7a1d2e8cdbadb236e3a8a35a4e921797ecf12d7fd8ce0c34464c3ea1ef027d7b1d4fec23a57dd575190cd73b062412a7f31ce3317ef2c8ea5532d004e62586a6",
+          "size": 543051,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2204,11 +2220,11 @@
           "target_version": [
             "1.21.6"
           ],
-          "version": "0.16.0+MC1.21.6",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.21.6/hermes-0.16.0+MC1.21.6.jar",
-          "sha1": "7b0041609c1ebd82a4ecfcffe684595fb18782b9",
-          "sha512": "27560d1233c20a09ca5e0f487676a622728447c4b9675ddcdcb1e409d10fd20f8950fed1abfd4017630228a8084995a923efbed2a83ff3456369b915e094b425",
-          "size": 539891,
+          "version": "0.18.0+MC1.21.6",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.21.6/hermes-0.18.0+MC1.21.6.jar",
+          "sha1": "a4fe7f80a5eabac9180edbc8f326c75cc4b2ba20",
+          "sha512": "c01eff5e9c7433605407f8d3c5a9402e9bc192dc42b2e3d85d981acaa3f0e83e65118f53d408823a4801bb886af5963b27b86a85f9b0b68c55081b63b3a7c77d",
+          "size": 543051,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2218,11 +2234,11 @@
           "target_version": [
             "1.21.5"
           ],
-          "version": "0.16.0+MC1.21.5",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.21.5/hermes-0.16.0+MC1.21.5.jar",
-          "sha1": "0551463a3e911297a9893d7e0c3a5b3a38825995",
-          "sha512": "1d55cfe86d91244677a26ebe890952280bda51a25d0768913886f0ae3673f3b9a666a2e62ac979d69fdd1443a102799e11db08915f8effb2ddbc1fa8c7a9ef60",
-          "size": 539903,
+          "version": "0.18.0+MC1.21.5",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.21.5/hermes-0.18.0+MC1.21.5.jar",
+          "sha1": "c1a6d373c51ad9543fce0e0b7bd9caf34b27ecf0",
+          "sha512": "5bb48f1b16687e4d9bbfe792bade72dc3500c8db8159b4f744f1e3e53bceea1ff279253e9f8d4c9311bce6a6e6b81bf2c9bd06b57e96a0b746f04fa2fc7b755d",
+          "size": 543061,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2232,11 +2248,11 @@
           "target_version": [
             "1.21.4"
           ],
-          "version": "0.16.0+MC1.21.4",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.21.4/hermes-0.16.0+MC1.21.4.jar",
-          "sha1": "63e9fcaa3750a487fd78423c20b8195b13110e64",
-          "sha512": "6674bea6e8475d5f48f6d6ae41739ac41dcf6182fb7ad7408741dc7647101430a8e488b8ed17f6993ee8509b51246ec87d8b8b1a9f39bf78153d093c893f97d5",
-          "size": 539667,
+          "version": "0.18.0+MC1.21.4",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.21.4/hermes-0.18.0+MC1.21.4.jar",
+          "sha1": "fdda9480d9e968a58545c29bdf31f0e7ff7c1bf1",
+          "sha512": "e76709d3f3705058ccbeae04c1d67fb64b9d4e0eccb9e05d4b2814163b0988f3092d8430187cd613c9207424732aab86d5e37aaf75d17830fc4c81c40787cfba",
+          "size": 542822,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2246,11 +2262,11 @@
           "target_version": [
             "1.21.3"
           ],
-          "version": "0.16.0+MC1.21.3",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.21.3/hermes-0.16.0+MC1.21.3.jar",
-          "sha1": "256dc90a7be990fb1c63aa2a56216541822133f6",
-          "sha512": "cc87159ac8de883cf404735d745e462b60f086aee4c1a43f00cd769734c4105e38a9c884ed67f1c501865e91f171c6cadd11bf1121fe02c4cc866dd2dbd66e4b",
-          "size": 539667,
+          "version": "0.18.0+MC1.21.3",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.21.3/hermes-0.18.0+MC1.21.3.jar",
+          "sha1": "9aef8c7d7dccba9f40bf4057ca44abf676e7cc5d",
+          "sha512": "69eced2cad325163fbf9ce0d627645a6be5d3819f62e9a25ac279385937eccebab8ba70e1e665967a61da597a6ca9b7618cd4635c50621473d124f06d689d011",
+          "size": 542822,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2260,11 +2276,11 @@
           "target_version": [
             "1.21.2"
           ],
-          "version": "0.16.0+MC1.21.2",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.21.2/hermes-0.16.0+MC1.21.2.jar",
-          "sha1": "afd319eb645615f9fea4d2cfb375cdeba8935ed1",
-          "sha512": "6fdeea0cc991d6998c121e3e807ad403cf743a1e04cafa32623f0dd3d74f8f30d6ed742e2b147560c74cb10b651515511298da75db15628cf4a9f13daa5fad44",
-          "size": 539665,
+          "version": "0.18.0+MC1.21.2",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.21.2/hermes-0.18.0+MC1.21.2.jar",
+          "sha1": "4806a9cd0a8d0ea37f85c878eeeb009e3871621c",
+          "sha512": "0bcfc1744844bf23aed4027ff1af2eef07e4a28cda828e657067a47ad7a7141f7154ba0208d9e122567506ae6e4c5d156dd671f7f756970b6a5353a57c91de86",
+          "size": 542821,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2274,11 +2290,11 @@
           "target_version": [
             "1.21.1"
           ],
-          "version": "0.16.0+MC1.21.1",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.21.1/hermes-0.16.0+MC1.21.1.jar",
-          "sha1": "06d4c4ad12b5657fcf6e184ff5ae81f7c6b3d45f",
-          "sha512": "9a0786cd68346346c8b720dabc6ca085d3f9da7ba9f7ce607c838fc06d760a83a63f582b431be79be37ee8124e2add3dd9d8cb2e64317f85759283638a46c8a9",
-          "size": 539488,
+          "version": "0.18.0+MC1.21.1",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.21.1/hermes-0.18.0+MC1.21.1.jar",
+          "sha1": "4d3001d08e305fa94322bcfc515a2405f557a337",
+          "sha512": "699908d24d9068fb1649ab2abff0ac05f1dbf7c4927ba55aed0fea20cece5dccf1891c071317538853914d20ad9f6768e528ea8fed649e4957e1dc66f1ebe684",
+          "size": 542647,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2288,11 +2304,11 @@
           "target_version": [
             "1.21"
           ],
-          "version": "0.16.0+MC1.21",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.21/hermes-0.16.0+MC1.21.jar",
-          "sha1": "a6e5e8e9cb02431160474eb7424c10fa981e58fc",
-          "sha512": "74e81f3473c468d3645308fc579e9a156009c9b5ccf24418b3429b8074f1a9458e28ba871d391faf7bf96173576bc935a8e7aafa3b1feca3b6ef8bfd5ed02574",
-          "size": 539485,
+          "version": "0.18.0+MC1.21",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.21/hermes-0.18.0+MC1.21.jar",
+          "sha1": "0369a60adfc9e8276915a1f5e52dab3cc98bf1ee",
+          "sha512": "3a3c2ed4b4b07ce0694dc2144538feb6cb58ff8bb531d5506e79e2edc437cca28d378bda04ea2624a03dab1ed6fee5405140b9399ebf41c883f52859181a3f4c",
+          "size": 542644,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2302,11 +2318,11 @@
           "target_version": [
             "1.20.6"
           ],
-          "version": "0.16.0+MC1.20.6",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.20.6/hermes-0.16.0+MC1.20.6.jar",
-          "sha1": "356e963ba30e4ea1060482984fabaf2e88e34675",
-          "sha512": "e89257d43b2b8387b71b4fa5c64b4085e495fba4664dcb8707b17bfa433684929b9aa1bafdf4430bfb698587fc59bdf8cadbec4fcaa484ac7f8a94bf41a2b73e",
-          "size": 539487,
+          "version": "0.18.0+MC1.20.6",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.20.6/hermes-0.18.0+MC1.20.6.jar",
+          "sha1": "2ed0051667ef2d7838d9ce242a3fe4f799fffd91",
+          "sha512": "bfc913f79a176c05a325caa855c287a560ac47fdda490ace11f5aada16e40a469acde2ca2b7b03014f3fc0052b45c059b0b04ff52a15b3b4d856a1d9ba17246f",
+          "size": 542709,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2316,11 +2332,11 @@
           "target_version": [
             "1.20.5"
           ],
-          "version": "0.16.0+MC1.20.5",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.20.5/hermes-0.16.0+MC1.20.5.jar",
-          "sha1": "488aff49545d07783f677f42b07c61bfdf14b69b",
-          "sha512": "435691025908d1ef310fb3aa54d9c34c30e4d0abbde93f83ccec1b97f0729ca48ef0b44f7a124e59cee1dcd56504e4b0ed212f12eb129427c3db7966a2be4f2b",
-          "size": 539492,
+          "version": "0.18.0+MC1.20.5",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.20.5/hermes-0.18.0+MC1.20.5.jar",
+          "sha1": "3177f0adf387e8c6ee4031b1df8b324bbff0edb2",
+          "sha512": "0ac0c6a4dae1728706325badcfac8b868008ab81531565aa66e1340dc7088d820f5c395658db3fe540549511176f27c635cbfde723ca4b6fddec5f97de95af7f",
+          "size": 542712,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2330,11 +2346,11 @@
           "target_version": [
             "1.20.4"
           ],
-          "version": "0.16.0+MC1.20.4",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.20.4/hermes-0.16.0+MC1.20.4.jar",
-          "sha1": "8f8c80eb6157a6ade70ca1ed4957caa3fdf1d58b",
-          "sha512": "0db8df17f4722e4f96f1ad243ad6ac43e14ce820cd1e32772b62016b432c3100c4ac40e11287a7919f00945b9f0a557058086b6ab147cfcae94dd5ef0e565ae4",
-          "size": 539199,
+          "version": "0.18.0+MC1.20.4",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.20.4/hermes-0.18.0+MC1.20.4.jar",
+          "sha1": "186b1e4ef8d52dd21e4148b2f6fcd0f1a003a88e",
+          "sha512": "c64b8f5b656289c53857f063dcd7025bc367d501235ebebfdd030700deb2cd3587a1818d48edb6c30108124119087dd853a25726e72c62a547ea6b318933d989",
+          "size": 542259,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2344,11 +2360,11 @@
           "target_version": [
             "1.20.3"
           ],
-          "version": "0.16.0+MC1.20.3",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.20.3/hermes-0.16.0+MC1.20.3.jar",
-          "sha1": "ec617dd34de7bd2c6a72306336a6b63f0950792f",
-          "sha512": "d6a82b9c279244de2da28a982b058d88fbf8e9173531deeeb08b766ced9a574337f86087c9af980a8df84f8fdd70373cd3a754713c5193c7c26e6fca5362533c",
-          "size": 539198,
+          "version": "0.18.0+MC1.20.3",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.20.3/hermes-0.18.0+MC1.20.3.jar",
+          "sha1": "d7f07b45dec804a37186e90955e93ac7e87f8599",
+          "sha512": "6fb13d7cf6bf732f4c7fc5331417e2124a728c04b93c078ab7345bbe745910a265adfcb38c703ad7181ee5bb9ef277416b3c52d7e9a50912abb76982b7891a61",
+          "size": 542258,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2358,11 +2374,11 @@
           "target_version": [
             "1.20.2"
           ],
-          "version": "0.16.0+MC1.20.2",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.20.2/hermes-0.16.0+MC1.20.2.jar",
-          "sha1": "6e288ee6c28c40be31ea0c5571c6ebbe455127e0",
-          "sha512": "1ebaa8c9a223cc489a14c64024cf4939a414671b1055d4eb503461766f010bffc9ab56429180d56eb92cef3778d419cba1232a0a6181951b8ef1ed07d29e9ccb",
-          "size": 539243,
+          "version": "0.18.0+MC1.20.2",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.20.2/hermes-0.18.0+MC1.20.2.jar",
+          "sha1": "56357c97ea64c190ce72d048a66d609b646d1edd",
+          "sha512": "09232932747421a4222d947037bdedac4e8c2ae07daaf3e2b9e7d8e077a7c805cb108c2e5e83efc587d84a630e66ead433bcb070a5aa3c9b63bd0d0365c066a7",
+          "size": 542416,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2372,11 +2388,11 @@
           "target_version": [
             "1.20.1"
           ],
-          "version": "0.16.0+MC1.20.1",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.20.1/hermes-0.16.0+MC1.20.1.jar",
-          "sha1": "ee9f135e31b4ef480365d2e662abaae6b064cfb0",
-          "sha512": "f087247fc3eae7833780d85abcb3fb187b8decd33b9654647a7df89af3b467b136ef6b31ad8e62e61ae7fbdcf3d1471b9c1c4712a136244e14e6c2a5b6a10c21",
-          "size": 539244,
+          "version": "0.18.0+MC1.20.1",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.20.1/hermes-0.18.0+MC1.20.1.jar",
+          "sha1": "c26143072edfd047f03b60eb36a6b4f4027a4e12",
+          "sha512": "8882cc684c11c98aed7bd5cbdde53c923a39dbb114842292c3e6489e747144b37e0a952883686244ac9ea26ccd07c1482f0e96db222853593c5dfa972db6c5de",
+          "size": 542407,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2386,11 +2402,11 @@
           "target_version": [
             "1.20"
           ],
-          "version": "0.16.0+MC1.20",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.20/hermes-0.16.0+MC1.20.jar",
-          "sha1": "2ca9c6e98cb99c35bbb45721de8b10aedf35ae69",
-          "sha512": "fb5639d9972e4229252b1909ceef49c2d6a1a7670b977643a38e073b9ebd7ca9cc22ad8f2b0b82850cfc56f674c28cf36dd5440ce5005a3627983fafb34c006c",
-          "size": 539240,
+          "version": "0.18.0+MC1.20",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.20/hermes-0.18.0+MC1.20.jar",
+          "sha1": "a2c986eb837ff07517c082f8ec24c175b3721377",
+          "sha512": "7b061e45313bb765017ce7cdf74fa22453359e083e24acfcf17061e931c718515f2a6894f3f2595a236da1ae65827afd71761ae57289cdcdc9a46ad2918061f9",
+          "size": 542404,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2400,11 +2416,11 @@
           "target_version": [
             "1.19.4"
           ],
-          "version": "0.16.0+MC1.19.4",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.19.4/hermes-0.16.0+MC1.19.4.jar",
-          "sha1": "406f6e090750b1faf6cfa64431e4e4f95ab88055",
-          "sha512": "34af8882e6503deeacbc0f4a330d1ee9da5b9d92a28e68354e669ec8b5960c38bdae954f65458fd9b5e16e95f4abfde994059f3f30be2bb6ee2d0732cbcaff8d",
-          "size": 539247,
+          "version": "0.18.0+MC1.19.4",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.19.4/hermes-0.18.0+MC1.19.4.jar",
+          "sha1": "0e7ce6f63dd1e72c2febdd9f0baeebd6ade9b926",
+          "sha512": "1568989a066a94c7c3cb402d1c72932dfab586536e3376208adde5f1c12f48adb1b4c21d9d92d8ea89e1ac17ede7d8beba263ef09bd26addd89c6da3e78f78ae",
+          "size": 542404,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2414,11 +2430,11 @@
           "target_version": [
             "1.19.3"
           ],
-          "version": "0.16.0+MC1.19.3",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.19.3/hermes-0.16.0+MC1.19.3.jar",
-          "sha1": "67788f736b53e937fe9532f620d85f59de378d6a",
-          "sha512": "58d2b607275c73791361a23ed39a50107cafe6662e02408104c0f449c4a3f9e4411e0c5c2a4e1b57bad4a1f7a5a2ca8a8ae3b5d20d924663308e5fc2500939ee",
-          "size": 539974,
+          "version": "0.18.0+MC1.19.3",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.19.3/hermes-0.18.0+MC1.19.3.jar",
+          "sha1": "98a730bbe4115d0baeac46d378c675c15a67c6c2",
+          "sha512": "4ef08326fba045d4e845f966e496082af9955ff59506bf8075f92dce74ce5e76ee1f53812376cf4f0d2d9365630420918403cd4bc070e626d88c8462592d461e",
+          "size": 543135,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2428,11 +2444,11 @@
           "target_version": [
             "1.19.2"
           ],
-          "version": "0.16.0+MC1.19.2",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.19.2/hermes-0.16.0+MC1.19.2.jar",
-          "sha1": "1ecf51f3b4632d0a36dd6ca57a1b979535b72540",
-          "sha512": "ffcccdd22e950d382d7d6eb000ce83841301b2da58d7f4835e4a0989dbadeea0805c9198cf72bee226216a925f45d5262705c03aeddf549d7009727650e007c8",
-          "size": 539940,
+          "version": "0.18.0+MC1.19.2",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.19.2/hermes-0.18.0+MC1.19.2.jar",
+          "sha1": "427765712df943b610107992c2449696ce57cc0d",
+          "sha512": "89c16443b35fd9f825f1b0272218d66acc07df89d065b7938ef35a578be3555a3d3163ec6142579cdc95fd249d8648a22cc57ce5274608eb894c35e2f3855ac7",
+          "size": 543096,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2442,11 +2458,11 @@
           "target_version": [
             "1.19.1"
           ],
-          "version": "0.16.0+MC1.19.1",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.19.1/hermes-0.16.0+MC1.19.1.jar",
-          "sha1": "c3eef0d1b5147fb3a0bc6bfa8fc426bcdca51719",
-          "sha512": "c1a84dd313d06fb61d02bb88fd5f795cd8d0814266318672b0c333f8cf3b6825066543802e1667c4810dfa75aeb58e3e82374f81bd60d971947dd9d5eb8cea2d",
-          "size": 539940,
+          "version": "0.18.0+MC1.19.1",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.19.1/hermes-0.18.0+MC1.19.1.jar",
+          "sha1": "c4566e3a5df4b77077476ee7b1345cd1297d966e",
+          "sha512": "d4db68b1bbfe6de6261b6a45417d9188454f3a01f08a71a48aa8654b1aae7d516b02c3cb5981eabb1f12850df213c6b2bf71eef3ce5454c614a200f41274b6c5",
+          "size": 543094,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2456,11 +2472,11 @@
           "target_version": [
             "1.19"
           ],
-          "version": "0.16.0+MC1.19",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.19/hermes-0.16.0+MC1.19.jar",
-          "sha1": "f0de737abcf8ebcec68f8d1d6ebf691690492bf5",
-          "sha512": "e3187b8c9d758ad8eed8fc98379ce21f19d619ba46c95f8fc28221e8f9b9b8745acad490df6e10b4209ad947acf9a73a8701c2cf96274ff493141eed0cf3e18c",
-          "size": 539803,
+          "version": "0.18.0+MC1.19",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.19/hermes-0.18.0+MC1.19.jar",
+          "sha1": "6b00843061ddba612f9c47928d12950bbfa6ae4a",
+          "sha512": "817fb244d38940b42955b5e5a2b72e40ea9f0f5689585e8c7c616dd682db7efffa04a0f0c306d8a428dd00cb97a38defd9747eef7a88aad632d7b149697e6e41",
+          "size": 542960,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2470,11 +2486,11 @@
           "target_version": [
             "1.18.2"
           ],
-          "version": "0.16.0+MC1.18.2",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.18.2/hermes-0.16.0+MC1.18.2.jar",
-          "sha1": "02f7bbc23444ae77b62a74220a6c82acd06c4697",
-          "sha512": "a5a5b0f575edf8bd13965d4acecae71e913ed6c91c9afa3eb806ced039e13fe02e96d57db34207d8b3205452266792251ced0dfcd1ae9947674a3b1b4e982693",
-          "size": 539539,
+          "version": "0.18.0+MC1.18.2",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.18.2/hermes-0.18.0+MC1.18.2.jar",
+          "sha1": "c6a88cbe43f3882edf300e8b69832ffb3f2acf06",
+          "sha512": "630f9d9c4451cfbb095f9f15b7d673d0d0b67164e6184923e9726487a297e2a0523ab6c978c6e45fea2585d31e309c462ed659da37475f56ce5430dc68c2d26d",
+          "size": 542699,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2484,11 +2500,11 @@
           "target_version": [
             "1.18.1"
           ],
-          "version": "0.16.0+MC1.18.1",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.18.1/hermes-0.16.0+MC1.18.1.jar",
-          "sha1": "c90f7f081300fe5d6117e6e7fd26c2545399d642",
-          "sha512": "aa60da5699add08a9b8cf9c04048364d7437c7a0120cfabe0385baa93f240a4235749fa4cd177e44398a6707ae011548ceb8a3ecd760fe1480cb7bae673842f3",
-          "size": 539397,
+          "version": "0.18.0+MC1.18.1",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.18.1/hermes-0.18.0+MC1.18.1.jar",
+          "sha1": "c64f33bb1ea2aa5a87df1aad1ea61cec06c31e9e",
+          "sha512": "e3396307210ba051b17081cea20e85f1ef7d212ad90cd634153e8bce9a12a581df502ff7ba287c08ffb2b456ad07bd06f4028b29e92a54424474ae599789bd60",
+          "size": 542558,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2498,11 +2514,11 @@
           "target_version": [
             "1.18"
           ],
-          "version": "0.16.0+MC1.18",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.18/hermes-0.16.0+MC1.18.jar",
-          "sha1": "6f2ac9cc7afb9439133ef4638b809bfd8c320ca4",
-          "sha512": "660fee2de711f70300734efc9ada07d5ff153f23d53945f6296df4289afe7f66123c74c7368d37795052d62f756835a34b5866c7b82c65a2f6798316eedf55a5",
-          "size": 539393,
+          "version": "0.18.0+MC1.18",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.18/hermes-0.18.0+MC1.18.jar",
+          "sha1": "b387dacc39cce87e201d7d463992b932b71032fd",
+          "sha512": "45fd789e1d3d1363fc7d2124040fc74cece684514f263fea48b55d480aa56d55a350dde7dea913959f792c00d6a571633295f35824d884ca3b471c1ea559c2b4",
+          "size": 542556,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2512,11 +2528,11 @@
           "target_version": [
             "1.17.1"
           ],
-          "version": "0.16.0+MC1.17.1",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.17.1/hermes-0.16.0+MC1.17.1.jar",
-          "sha1": "c0a01b638af017988bf790e993ca688f23579d37",
-          "sha512": "36fc4e496566d2851555dfb5271f057cfa07ea764be21067c1fa60950b1a498999fda9dbb33f77644cc80b366988ca30af48f3810bef59a23aa93977ad4a67da",
-          "size": 539408,
+          "version": "0.18.0+MC1.17.1",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.17.1/hermes-0.18.0+MC1.17.1.jar",
+          "sha1": "48dfbf73dbfd285758a9256d8c12bb0dce7ffea8",
+          "sha512": "337ef5b0fee61444c7234a426b04acddb32a48bc8414aeed14d81d7b873b5415d8bf1f1d5fb21661ee391e7f117f4859b00b25f31b3b6b97f8eaa8e427b79b62",
+          "size": 542569,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2526,11 +2542,11 @@
           "target_version": [
             "1.17"
           ],
-          "version": "0.16.0+MC1.17",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.17/hermes-0.16.0+MC1.17.jar",
-          "sha1": "0d09bc31479718d3acb26a9e8bf41604d11786d6",
-          "sha512": "e87bbe68b809bb5d4800c93d3a1b49fdd98098f457932efb9057292fc16347053d95b97f20b0d2ea7458dc1d71a76c0f479e22e4d1fbee46c57bb8b0f6ce16c2",
-          "size": 539414,
+          "version": "0.18.0+MC1.17",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.17/hermes-0.18.0+MC1.17.jar",
+          "sha1": "94af85a3af93b8c3b87de477ef0eb231dc9369ed",
+          "sha512": "f4cd2d63b70268081638cea178b69183713d3dcf5870eb99211cc28e093c78c3893abe438ac904769aa13db673c4852100cbd45f493ec1ab0e28b583cb007af4",
+          "size": 542577,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2540,11 +2556,11 @@
           "target_version": [
             "1.16.5"
           ],
-          "version": "0.16.0+MC1.16.5",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.16.5/hermes-0.16.0+MC1.16.5.jar",
-          "sha1": "8df082b956d8aa8ea76373422d9f03bdeaab38b1",
-          "sha512": "0df098a1fc22254e088fac091f47622e1f40f002d2ff8fa39211dc87fafac7422c030e328c85682eec7ef801e1498a1ec53eec356a5165e5c127724b52acce1a",
-          "size": 539347,
+          "version": "0.18.0+MC1.16.5",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.16.5/hermes-0.18.0+MC1.16.5.jar",
+          "sha1": "427db802b0734b35f66b6c7efeabe20b3a8b5fe1",
+          "sha512": "6a335344f1ca7a0bd16d21518b71484bd5f3fde87fc04d33a4a02ca9d2fc4547d8d526709a4c0ffd779efe912be2b0060f2fbd9358ac82c063b50a96216869e4",
+          "size": 542510,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2554,11 +2570,11 @@
           "target_version": [
             "1.16.4"
           ],
-          "version": "0.16.0+MC1.16.4",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.16.4/hermes-0.16.0+MC1.16.4.jar",
-          "sha1": "0e0efb031fa1ff9c43af633aef6ba4b7f300afdc",
-          "sha512": "c134103f80e582ccf20715508c0622ff6c4a203c620cc109a5528bf4b3a91887e8bd5318784806e9232c687bb655014907fd812f473cef952655c1ecae6887bb",
-          "size": 539348,
+          "version": "0.18.0+MC1.16.4",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.16.4/hermes-0.18.0+MC1.16.4.jar",
+          "sha1": "2cf66044bf5b82a03a65e5792d1207840643a8d6",
+          "sha512": "62aad03fe7371c3c1771e9eeb75c6277098b14244c5f84fa228000c78befb129218f8b862ddff4335e665c2982068e531a98660816d0885c42360de9fb6d18db",
+          "size": 542510,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2568,11 +2584,11 @@
           "target_version": [
             "1.16.3"
           ],
-          "version": "0.16.0+MC1.16.3",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.16.3/hermes-0.16.0+MC1.16.3.jar",
-          "sha1": "131c1b10eb2f043754a81dc8e53ea8cf0b0613e3",
-          "sha512": "c2c49abd93d7516f4956b6f0138825fe3a3fc329c2d385111bd5bb4014b69cbf674a1f15b5d0a2cc4a23d183d86102ed3f26b242e7106cded81adb1d42120454",
-          "size": 539348,
+          "version": "0.18.0+MC1.16.3",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.16.3/hermes-0.18.0+MC1.16.3.jar",
+          "sha1": "6e2579ec3cdb274cec2c8c5dad28d653cba85ae8",
+          "sha512": "cb222c932eada1375c79401d699b8fe358c25ec2a37d2260b1a04e5923829dafba2ee3fa9ec44c3d7bb7658905444a7cb5499ab661a32c335eeddda71c99afb6",
+          "size": 542511,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2582,11 +2598,11 @@
           "target_version": [
             "1.16.2"
           ],
-          "version": "0.16.0+MC1.16.2",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.16.2/hermes-0.16.0+MC1.16.2.jar",
-          "sha1": "57117ee687ff50aa1a0fc1fbb42212600ee83f52",
-          "sha512": "347958ac007892dedf280cf6c7e172a6610f1d87eece7d7dc6a570a32ca0fb78872a9be8b118500670bf37f744d1521e661df4aa4b153c134487aa0c6a756c6b",
-          "size": 539346,
+          "version": "0.18.0+MC1.16.2",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.16.2/hermes-0.18.0+MC1.16.2.jar",
+          "sha1": "fbd8ddfdf73ca1192d35906a2b9eb7f1274dd2d1",
+          "sha512": "a05d82d154b63bcb17a6d55ff97fa91bcef84d42b1a3d06f11787c133a4b91a89c14c9f017ea84814960e6fa6c9b796bd7c3241f2f7a879be58e03385bbc4556",
+          "size": 542511,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2596,11 +2612,11 @@
           "target_version": [
             "1.16.1"
           ],
-          "version": "0.16.0+MC1.16.1",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.16.1/hermes-0.16.0+MC1.16.1.jar",
-          "sha1": "a84f5438722309368eda2a62435a38f4f216f491",
-          "sha512": "4a931c40d72e7a49199a709bddf6cdc8a79ed8e616d33be7678d38b4d76bb67c94bdf5ada322f3809c6dafe41f04cfe1ae6328a8aed0653c0ad54c8f249eee8b",
-          "size": 539093,
+          "version": "0.18.0+MC1.16.1",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.16.1/hermes-0.18.0+MC1.16.1.jar",
+          "sha1": "462970b68dcfb2ace43cec1aa10a19fe01931e9d",
+          "sha512": "3df2ba36e7f68bb92a69a7cf2f02f94a22a66caf0ec7f795f10545208c11934dde08a0b97a7a902060742722573d0a61613d789267cef44752aaecd340eeaa51",
+          "size": 542255,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2610,11 +2626,11 @@
           "target_version": [
             "1.16"
           ],
-          "version": "0.16.0+MC1.16",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.16/hermes-0.16.0+MC1.16.jar",
-          "sha1": "aafa478d744b29c4f6b0f30a7916a48880fef145",
-          "sha512": "48c20cf9634dde500d239a7358be1b64e3ebb4451f40e19b34c466c17542872e3f607246e92c2eaf2d234376ecd8649067b2fadc6395bdec6415f526065ae0d7",
-          "size": 539090,
+          "version": "0.18.0+MC1.16",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.16/hermes-0.18.0+MC1.16.jar",
+          "sha1": "6254d62b9759218bb2b2ab1e92722f2ff088be79",
+          "sha512": "3b50b4b986a9abfa222a737f826e982032bf4ba797d1c1b3ba4e8b5a10b819e39118f1e97b651fce6bfa08d8dfbe403ce6fd98b633d2a8fa6b429c9d59724cba",
+          "size": 542254,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2624,11 +2640,11 @@
           "target_version": [
             "1.15.2"
           ],
-          "version": "0.16.0+MC1.15.2",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.15.2/hermes-0.16.0+MC1.15.2.jar",
-          "sha1": "a2feebbbadb1fe192d26ca661fb4299969a4a538",
-          "sha512": "5a03acfa6b5869d3825e131c1599d3f98e13064dec041e5f7e2dc9a632dea4ef21f9cdf0235561a77e05ab31f0aaa893daf3c60b565ffaff1b4ae8313c78e637",
-          "size": 541201,
+          "version": "0.18.0+MC1.15.2",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.15.2/hermes-0.18.0+MC1.15.2.jar",
+          "sha1": "306b7a13aa25c10d6ef27d250bbf0c6960941c58",
+          "sha512": "17f37d7b4428bc4026ecf3c36ec6d35945bea87da1c943b1a25f1126846278b40c737479020c591c19485f5b6e1a640be8a903117623c27c5b3fc9b2415206e3",
+          "size": 544371,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2638,11 +2654,11 @@
           "target_version": [
             "1.15.1"
           ],
-          "version": "0.16.0+MC1.15.1",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.15.1/hermes-0.16.0+MC1.15.1.jar",
-          "sha1": "165818a4e3021ce098b0f280f730abec06d000e6",
-          "sha512": "2d1fdb653cd8459d9151103b6ebcbcb867e24f395dff977a68d9aea9bdf442f2f00c534bfc85cb524446fff39051a7f4acc0ab8102d1bd803ea609a55c05f03e",
-          "size": 541201,
+          "version": "0.18.0+MC1.15.1",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.15.1/hermes-0.18.0+MC1.15.1.jar",
+          "sha1": "a6cce72c206652c0a910b785ca3622d70b356020",
+          "sha512": "7339c7396e32cc29896cacaf510fefbf5e4c6c167ea2ac666db48509c348e44cd27bc283546398287ab2a5e4b0452bde8be58159b50a59f6d65fbb200836b809",
+          "size": 544369,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2652,11 +2668,11 @@
           "target_version": [
             "1.15"
           ],
-          "version": "0.16.0+MC1.15",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.15/hermes-0.16.0+MC1.15.jar",
-          "sha1": "68fad16b35cf51d8ab7b2d6424be493d696e97bf",
-          "sha512": "b77f5fee8c66b0f0d0c61f8c61557525a7adcce87f2cd6d80c70ecbc4ca9cd5c79ca303866fed0892a7f32dae59cbbf7b2927669824ef07a34bb52cc34801ddf",
-          "size": 541199,
+          "version": "0.18.0+MC1.15",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.15/hermes-0.18.0+MC1.15.jar",
+          "sha1": "a67250851a2e9c284c388a65c4c68ff265d48afa",
+          "sha512": "6f03868836cca1ea6506454cb70bd4eb6d3ca5fe33f05bc3fd53d280433748d6170281acded681b284bb4006ea6a80a17fd502d5775647ca021b6e58a84bb3cc",
+          "size": 544367,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2666,11 +2682,11 @@
           "target_version": [
             "1.14.4"
           ],
-          "version": "0.16.0+MC1.14.4",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.14.4/hermes-0.16.0+MC1.14.4.jar",
-          "sha1": "c62122d9c0f44cd2d5a8025658b7a838b9d3dc08",
-          "sha512": "14f9e2f717a9c8496c51253b1ac675a91bb85bd0c2beb49db781b660f0d4591b2962a3b762336ffecb29495c29b62075318d3d85f94aa5842b5dbe68cf9841ec",
-          "size": 541201,
+          "version": "0.18.0+MC1.14.4",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.14.4/hermes-0.18.0+MC1.14.4.jar",
+          "sha1": "8466d391fb6a6e8bc0da269d40310125323cc875",
+          "sha512": "b2a3dba83d2f31e29769582e950b58717779722c5decfd71761daafb6538cc83e51e9ffe2154846b88395cf0f918253f5e362b52cce1592225d5e405596748d8",
+          "size": 544368,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2680,11 +2696,11 @@
           "target_version": [
             "1.14.3"
           ],
-          "version": "0.16.0+MC1.14.3",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.14.3/hermes-0.16.0+MC1.14.3.jar",
-          "sha1": "9e38d05fbba3801e5f4a808b1ada359548e8ceec",
-          "sha512": "6f786b957c014ae7c0b50c906eb8f0d8a110283978258a72e84d86883ba010d864c1aac40abe8d91f3f26ec631cfd58a65ab2f5fc78582d81f46d37383c68573",
-          "size": 541132,
+          "version": "0.18.0+MC1.14.3",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.14.3/hermes-0.18.0+MC1.14.3.jar",
+          "sha1": "e3b3ea59a56078b0613f15c469fdd5906e07bfdc",
+          "sha512": "b62fb9d8932a242335bb387341a801654043e420ece42adad4ab1fdcf4d104503dac45544a0185c3236e211ee227f24175e62364d077413056b2ade315b4db39",
+          "size": 544296,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2694,11 +2710,11 @@
           "target_version": [
             "1.14.2"
           ],
-          "version": "0.16.0+MC1.14.2",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.14.2/hermes-0.16.0+MC1.14.2.jar",
-          "sha1": "e5b3010b4a2e6245c7b464237ecddb966af24047",
-          "sha512": "771a9a2a32904921b98e7dde5b8e858b2e62817604f9b14d55c4ab1ea4c4bdb26427b11587a4ab32258e72fa86589b80868fd0f4f16ccfb3b8638f07491caf81",
-          "size": 541132,
+          "version": "0.18.0+MC1.14.2",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.14.2/hermes-0.18.0+MC1.14.2.jar",
+          "sha1": "382f688dba2b97921e4e5522987ea991a0784b1e",
+          "sha512": "ab5eac34b376e71a543d339584b9d9b83418cc4bffa89602be99e7071e62da86b292a90ac6298bb4ca83c72df6aa6e2145d64d026eb8297633a34a93355bea2c",
+          "size": 544299,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2708,11 +2724,11 @@
           "target_version": [
             "1.14.1"
           ],
-          "version": "0.16.0+MC1.14.1",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.14.1/hermes-0.16.0+MC1.14.1.jar",
-          "sha1": "913f9cb44f376a5cdbaa74b44d063f7715d6249b",
-          "sha512": "9838d0a25f14607a9fc45e4414b4436fc48d99502114f07c65d5079f31c7f29f287cf213b2bcc6b2b7687ce80ade136e5fc858629afc5c40eea1ccb431cbea29",
-          "size": 541131,
+          "version": "0.18.0+MC1.14.1",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.14.1/hermes-0.18.0+MC1.14.1.jar",
+          "sha1": "1a36f9401e5d4351b956420977609fe768be1fee",
+          "sha512": "394bd50c6dccc954914aa9f83a3e67ad5d29b6071e1cc63e97406ae8ce7285a4a923fc9295beb74076d8467da963f15b45823f92beafe543b81029c8c48c3448",
+          "size": 544296,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2722,11 +2738,11 @@
           "target_version": [
             "1.14"
           ],
-          "version": "0.16.0+MC1.14",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/hermes/1.14/hermes-0.16.0+MC1.14.jar",
-          "sha1": "726e30562f11e6e63b1e0696cf1095a8be5132c2",
-          "sha512": "fa0f064e32b4a97d1c92ad9e263050496cef6ed3ddab784bc9b1e2c81c1b3cd6b514b442a89d0b3e644e92c0e649c3aa63e25f0b3650512e95786fffe9189928",
-          "size": 541103,
+          "version": "0.18.0+MC1.14",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/hermes/1.14/hermes-0.18.0+MC1.14.jar",
+          "sha1": "d891cd667c653811cde5fd290adb09f81291bd53",
+          "sha512": "15341406d74dc716defdcddf3057bbdb64ad4bf3f93c6b0d5bfeb856f7836670a7e4a2dbbeb1588b9d487566771ec841c6e271f1d547875c0d799bba0eadc2ef",
+          "size": 544268,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -2742,6 +2758,7 @@
       "versions": [
         {
           "target_version": [
+            "26.4",
             "26.3",
             "26.2",
             "26.1.2",
@@ -5327,11 +5344,11 @@
           "target_version": [
             "26.3"
           ],
-          "version": "1.2.5+26.3",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/planifolia/26.3/planifolia-1.2.5+26.3.jar",
-          "sha1": "bf077ede853d901249cf5e104ee697526e57e56f",
-          "sha512": "d5d8aefbdddb171d6c2424d440fd9d563490d4c205acd1ab04d7a07072c1f32ffc976b5bd1527035ff54b39fb36111ee5755cd6cd753a7369f744ce81f408e86",
-          "size": 156848,
+          "version": "1.2.6+26.3",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/planifolia/26.3/planifolia-1.2.6+26.3.jar",
+          "sha1": "749486c8ff3750042c97cd05c1c0ace4a6140c68",
+          "sha512": "aeab89cdb3efdea1cd6708f99e1665bdf85a825d9b73386e35e351ea08fd06460bffe9485988774e7a6e7a9cd3c38e5fb340ed556d1f11c6d8914d82a95c36f3",
+          "size": 156798,
           "dependencies": [
             "sodium"
           ],
@@ -5547,6 +5564,7 @@
       "versions": [
         {
           "target_version": [
+            "26.4",
             "26.3",
             "26.2",
             "26.1.2",
@@ -5634,11 +5652,11 @@
           "target_version": [
             "1.16.1"
           ],
-          "version": "1.8+1.16.1",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/a7ce5b5dfd00e7d5cf25400592921606e7485ae9/legal-mods/seedqueue/1.16.1/seedqueue-1.8+1.16.1.jar",
-          "sha1": "d677c5507afbdc4939b1e1f538f193136cb1fe14",
-          "sha512": "d68793d76f0973ece4c72fee3df15ead56fead189ed14c9fbdd0e61084d73f5c7ced868e7c30a25bcdb3ccd63ba370f5806f326ef28f015acdcda052bb53c460",
-          "size": 224626,
+          "version": "1.8.1+1.16.1",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/seedqueue/1.16.1/seedqueue-1.8.1+1.16.1.jar",
+          "sha1": "22dc955ada020026f1a07298cee5f2b01dd3195f",
+          "sha512": "ed9cf563b9299913d23de018e03bcb6c5b27caa97810dc56bb42891152b353670fa7c3177d7a7ba3252f96fe191e42e10e909c5b2eacc420fd7ab47d18d074be",
+          "size": 224080,
           "dependencies": [
             "atum",
             "speedrunapi"
@@ -5652,11 +5670,11 @@
           "target_version": [
             "1.15.2"
           ],
-          "version": "1.5.3+1.15.2",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/2ba63fc475270404e4a1c1f910f22bdc9bc14186/legal-mods/seedqueue/1.15.2/seedqueue-1.5.3+1.15.2.jar",
-          "sha1": "13958d85a87e86815eadf758aeb5f22cc777e886",
-          "sha512": "4eb75bb31d04bb621217b891334f40f88bd1f5b4ed2888ceee605022b25dc7548917c4f6de127dfa79f9793b5db22bdc0d3d4c5648dfbd4fb8ade6f9df0379a5",
-          "size": 227801,
+          "version": "1.5.4+1.15.2",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/seedqueue/1.15.2/seedqueue-1.5.4+1.15.2.jar",
+          "sha1": "893e6bf452fa366346e0a88122a54bcfcc71c1e7",
+          "sha512": "2ef1f981f088e29b8c4f6f1f908d742ebd40036c0ff48eafed6017f8969dde29f368e13d7f071b89274d72ebd1754cb1365b38706305efb10b546d70ae3749ae",
+          "size": 229185,
           "dependencies": [
             "atum",
             "speedrunapi"
@@ -7961,11 +7979,11 @@
           "target_version": [
             "1.13.2"
           ],
-          "version": "1.2.2+1.13.2",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/2ba63fc475270404e4a1c1f910f22bdc9bc14186/legal-mods/standardsettings/1.13.2/standardsettings-1.2.2+1.13.2.jar",
-          "sha1": "53b03116e14746477ab95741c5c7ebb3f281abe8",
-          "sha512": "c7633bc600dfe638fad04130fac48c67b93984f960a42c93b9a634cf4eac742bf6276f02402b261fe99c07ef0068fb4b81e2e997c5d7d17204881315c93bf355",
-          "size": 36031,
+          "version": "1.2.3+1.13.2",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/standardsettings/1.13.2/standardsettings-1.2.3+1.13.2.jar",
+          "sha1": "4c6eb29b577f2d58f0bbb5675ba5c7845bb9a2c8",
+          "sha512": "3c8b69d4c08a41327b58f74bef13eddff6afa3bd4ff0aaca8b2a539adc3819aa8b14f860c41da74c857c20766629d8a03c618147b0416df3916019f1923d226c",
+          "size": 36057,
           "recommended": false,
           "intermediary": [
             "net.legacyfabric:intermediary"
