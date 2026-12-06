@@ -3483,11 +3483,11 @@
           "target_version": [
             "26.3"
           ],
-          "version": "0.26.2+mc26.3",
-          "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/xS0Q8LSi/lithium-fabric-0.26.2%2Bmc26.3.jar",
-          "sha1": "dd5a4ec2c68d7601d8bce9076f789c55a5f8bef3",
-          "sha512": "4d7fee66132eedc71feab9390b92c95d7058edbdad0fecfac1d836a2950b97a7ca463afbede61c7ef361ce65e1f927ab9e89dde5bf2e0e0ce486afb5c5dbee40",
-          "size": 914543,
+          "version": "0.26.4+mc26.3",
+          "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Lal8mJGR/lithium-fabric-0.26.4%2Bmc26.3.jar",
+          "sha1": "b87fcae581c1ff1b3aac8314004c9d7616f90827",
+          "sha512": "033f85813b0bcafe848a55dd741b9b1a30685dcdf774a922507bf63716b16bfd0fc12856ffc4ca3c76a36f6dc73310a7dfdc4b6dc9e35c21a4482627b1d30b85",
+          "size": 921530,
           "dependencies": [
             "mixinextras"
           ],
@@ -6151,11 +6151,11 @@
           "target_version": [
             "26.3"
           ],
-          "version": "0.9.3-alpha.1+mc26.3",
-          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/v4PSXean/sodium-fabric-0.9.3-alpha.1%2Bmc26.3.jar",
-          "sha1": "5d88caf6f3e182cd39d0fb0d2e7200c5e613f287",
-          "sha512": "8aa044fea0185855e2ca0971b4e3b3bc1ee4c616e3a7d6ca4d4b979fbb99340678c0bf6acd16be04095bc885b75b4caf95401486e91b65239385e98fab6d3542",
-          "size": 1911459,
+          "version": "0.9.3+mc26.3",
+          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/tFcTKXDx/sodium-fabric-0.9.3%2Bmc26.3.jar",
+          "sha1": "818009279d57d8c8c4fa814e685e7c9122f7677f",
+          "sha512": "fa087631e4677b571336974452ba2d21360c4f844325c1fe1695ee3907c3679212aea9081405c6793d55930b88661d62b615342453719a27cf11184946603dc4",
+          "size": 1914989,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -6208,11 +6208,11 @@
           "target_version": [
             "1.21.11"
           ],
-          "version": "0.8.15-beta.1+mc1.21.11",
-          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/RB7CDjTS/sodium-fabric-0.8.15-beta.1%2Bmc1.21.11.jar",
-          "sha1": "5469cef6f5dddd72a1216d9a15393c90d8eb5f33",
-          "sha512": "9d4270f5cff0a128bcadbf74f272c2de53fbe30389f307273bbcbaafdc30618ab30eea5f51b8bb7f95c0a17066c3f14c9323a7082cc809afd14994c7767534fa",
-          "size": 1914874,
+          "version": "0.8.14+mc1.21.11",
+          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/rkdTcxoT/sodium-fabric-0.8.14%2Bmc1.21.11.jar",
+          "sha1": "4a8733fe544168068d12fa94b2ab03e6c0c7bf91",
+          "sha512": "04c43f9e8534b87a52c42ffd51b0e344d4ef92dc9cc52da33d13af6a18bf74b05380d2027f1e0db982698d0aff274c42741c1e21b313b0cd75ed3af005fc98d9",
+          "size": 1909150,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
