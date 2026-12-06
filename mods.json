@@ -5652,11 +5652,11 @@
           "target_version": [
             "1.16.1"
           ],
-          "version": "1.8.1+1.16.1",
-          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/f97b3039cae7c73d891bdb6acbb7723392b94eb2/legal-mods/seedqueue/1.16.1/seedqueue-1.8.1+1.16.1.jar",
-          "sha1": "22dc955ada020026f1a07298cee5f2b01dd3195f",
-          "sha512": "ed9cf563b9299913d23de018e03bcb6c5b27caa97810dc56bb42891152b353670fa7c3177d7a7ba3252f96fe191e42e10e909c5b2eacc420fd7ab47d18d074be",
-          "size": 224080,
+          "version": "1.8.2+1.16.1",
+          "url": "https://github.com/Minecraft-Java-Edition-Speedrunning/legal-mods/raw/862df8672efd646247966732d197548e3a2c2593/legal-mods/seedqueue/1.16.1/seedqueue-1.8.2+1.16.1.jar",
+          "sha1": "cb0d4fbddfe85decb4db4d0e2ae8bf3f54be009b",
+          "sha512": "5f9a6789b5d3c3848fc87bdd596dad99fa5c281755f4752dc81fc771491c035f60bb87d5fd148e344a1de89e1d1cc7e1df907fdae9661712f447a96fcb367b5c",
+          "size": 224122,
           "dependencies": [
             "atum",
             "speedrunapi"
