@@ -272,11 +272,11 @@
           "target_version": [
             "26.3"
           ],
-          "version": "1.18.0",
-          "url": "https://cdn.modrinth.com/data/wNlielYC/versions/MDDuShtC/draftout-1.18.0.jar",
-          "sha1": "1e5630f4f4af31b991ad764ba8445bcc08c6c963",
-          "sha512": "f19d1144ae13dd63e0e8d35742b55a79929a86a718958a8f0266f8316b3ce3f88ff393f8c5a44c067cadf93c07cb8a85451a2ceac1fcbded6eabdea02d023f9b",
-          "size": 7147280,
+          "version": "1.19.0",
+          "url": "https://cdn.modrinth.com/data/wNlielYC/versions/LKdRdzgh/draftout-1.19.0.jar",
+          "sha1": "a794f9d6119c060c500d9e4420271554c288b20b",
+          "sha512": "cf638e719715171431562adfc94bd3774efa8388a8d14cdb9d931d798d7b8c576e74c023e45f5619420a4d4bf972158caa747c5eba0ee5d3bfa1bb15d97d9225",
+          "size": 7233251,
           "intermediary": [
             "net.fabricmc:intermediary"
           ],
@@ -463,6 +463,28 @@
             "net.fabricmc:intermediary"
           ],
           "license": "MIT"
+        }
+      ]
+    },
+    {
+      "modid": "heatshrink",
+      "name": "Heatshrink",
+      "description": "Mod that halves the size of nether regions",
+      "homepage": "https://github.com/logwet/heatshrink",
+      "versions": [
+        {
+          "target_version": [
+            "1.16.1"
+          ],
+          "version": "1.0.0",
+          "url": "https://github.com/logwet/heatshrink/releases/download/v1.0.0/heatshrink-1.0.0.jar",
+          "sha1": "ddf9a919cde13493c4db01cb33d1c7c839750c57",
+          "sha512": "0df509c4b72818aa22cffe79bba1303f4493f69685f4cc87fa4be071cf8dbfbc865427964c4b462306719f377cb9c7166ea826505c2ea16c0aae66661ed37c11",
+          "size": 19725,
+          "intermediary": [
+            "net.fabricmc:intermediary"
+          ],
+          "license": "GPL-3.0"
         }
       ]
     },
@@ -925,11 +947,11 @@
           "target_version": [
             "1.16.1"
           ],
-          "version": "6.0.12",
-          "url": "https://cdn.modrinth.com/data/I9W1u5Ac/versions/Uppa2nGO/mcsrranked-6.0.12.jar",
-          "sha1": "3a896bf8cb13c695206cd59db5f0fa650bbe1069",
-          "sha512": "bc2cd6b137fb5beccff7d8b690bc59388546da2f9c4cba2bf5c979f86d561625ea72a4eef50192369d514880b0efd1881af9f890e76d7af3d3671c82de9d9f47",
-          "size": 45116945,
+          "version": "6.1.1",
+          "url": "https://cdn.modrinth.com/data/I9W1u5Ac/versions/U1VnFKDT/mcsrranked-6.1.1.jar",
+          "sha1": "0b9f9f6eec5094c6712cc435e906dddcbf908ebb",
+          "sha512": "0d1c1fac70e2ce1a6a605379987057cffa6cb52d72b41ee21d458f12742d7a0920bff4c399566be9643b210b0c30a1a7bcb6c59dfd0ca479fda179eee8ec74cc",
+          "size": 45375469,
           "dependencies": [
             "lithium"
           ],
