@@ -3981,7 +3981,7 @@
       "modid": "no-paus",
       "name": "No Paus",
       "description": "Backports pause on lost focus disabling functionality from 12w34a to earlier versions",
-      "homepage": "https://git.sr.ht/~tildejustin/no-paus",
+      "homepage": "https://modrinth.com/mod/no-paus",
       "versions": [
         {
           "target_version": [
@@ -4004,7 +4004,7 @@
       "modid": "optifabric",
       "name": "OptiFabric",
       "description": "OptiFabric is a mod that loads OptiFine into Fabric",
-      "homepage": "https://git.sr.ht/~tildejustin/optifabric",
+      "homepage": "https://modrinth.com/mod/legacy-optifabric",
       "versions": [
         {
           "target_version": [

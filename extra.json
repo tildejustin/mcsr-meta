@@ -963,6 +963,28 @@
       ]
     },
     {
+      "modid": "mcsrtandem",
+      "name": "MCSR Tandem",
+      "description": "Speedrun Minecraft with friends!",
+      "homepage": "https://mcsrtandem.com",
+      "versions": [
+        {
+          "target_version": [
+            "1.16.1"
+          ],
+          "version": "0.1.0+40ac0009",
+          "url": "https://cdn.modrinth.com/data/3CK7D9Ku/versions/4kgRSqKG/mcsr-tandem-0.1.0%2B40ac0009.jar",
+          "sha1": "ddb4c678fc6d2acc19ba4d0e779e90346041c07b",
+          "sha512": "24a786332af86e7d845e8fd4b80d1e7b3366d3a518873939de067102507dde1c41ac7a383364ae37f01997113b9282b7916ae196cb5b06621063f11743368ae0",
+          "size": 38495973,
+          "intermediary": [
+            "net.fabricmc:intermediary"
+          ],
+          "license": "All-Rights-Reserved"
+        }
+      ]
+    },
+    {
       "modid": "no-telemetry",
       "name": "No Telemetry",
       "description": "Disable the telemetry introduced in 21w38a",
